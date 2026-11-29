@@ -1,0 +1,6038 @@
+{
+  "A1": {
+    "vocab": [
+      {
+        "es": "hello",
+        "ar": "مرحباً"
+      },
+      {
+        "es": "good evening",
+        "ar": "مساء الخير"
+      },
+      {
+        "es": "hi",
+        "ar": "أهلاً"
+      },
+      {
+        "es": "goodbye",
+        "ar": "إلى اللقاء"
+      },
+      {
+        "es": "thank you",
+        "ar": "شكراً"
+      },
+      {
+        "es": "please",
+        "ar": "من فضلك"
+      },
+      {
+        "es": "yes",
+        "ar": "نعم"
+      },
+      {
+        "es": "no",
+        "ar": "لا"
+      },
+      {
+        "es": "excuse me",
+        "ar": "عفواً"
+      },
+      {
+        "es": "nice to meet you",
+        "ar": "تشرفت بمعرفتك"
+      },
+      {
+        "es": "mother",
+        "ar": "الأم"
+      },
+      {
+        "es": "father",
+        "ar": "الأب"
+      },
+      {
+        "es": "brother",
+        "ar": "الأخ"
+      },
+      {
+        "es": "sister",
+        "ar": "الأخت"
+      },
+      {
+        "es": "son",
+        "ar": "الابن"
+      },
+      {
+        "es": "daughter",
+        "ar": "الابنة"
+      },
+      {
+        "es": "family",
+        "ar": "العائلة"
+      },
+      {
+        "es": "grandfather",
+        "ar": "الجد"
+      },
+      {
+        "es": "grandmother",
+        "ar": "الجدة"
+      },
+      {
+        "es": "friend",
+        "ar": "الصديق"
+      },
+      {
+        "es": "house",
+        "ar": "المنزل"
+      },
+      {
+        "es": "room",
+        "ar": "الغرفة"
+      },
+      {
+        "es": "kitchen",
+        "ar": "المطبخ"
+      },
+      {
+        "es": "door",
+        "ar": "الباب"
+      },
+      {
+        "es": "window",
+        "ar": "النافذة"
+      },
+      {
+        "es": "table",
+        "ar": "الطاولة"
+      },
+      {
+        "es": "chair",
+        "ar": "الكرسي"
+      },
+      {
+        "es": "bed",
+        "ar": "السرير"
+      },
+      {
+        "es": "key",
+        "ar": "المفتاح"
+      },
+      {
+        "es": "lamp",
+        "ar": "المصباح"
+      },
+      {
+        "es": "water",
+        "ar": "الماء"
+      },
+      {
+        "es": "bread",
+        "ar": "الخبز"
+      },
+      {
+        "es": "milk",
+        "ar": "الحليب"
+      },
+      {
+        "es": "tea",
+        "ar": "الشاي"
+      },
+      {
+        "es": "coffee",
+        "ar": "القهوة"
+      },
+      {
+        "es": "cheese",
+        "ar": "الجبن"
+      },
+      {
+        "es": "apple",
+        "ar": "التفاحة"
+      },
+      {
+        "es": "soup",
+        "ar": "الحساء"
+      },
+      {
+        "es": "rice",
+        "ar": "الأرز"
+      },
+      {
+        "es": "egg",
+        "ar": "البيضة"
+      },
+      {
+        "es": "shirt",
+        "ar": "القميص"
+      },
+      {
+        "es": "trousers",
+        "ar": "البنطال"
+      },
+      {
+        "es": "dress",
+        "ar": "الفستان"
+      },
+      {
+        "es": "jacket",
+        "ar": "السترة"
+      },
+      {
+        "es": "shoes",
+        "ar": "الأحذية"
+      },
+      {
+        "es": "hat",
+        "ar": "القبعة"
+      },
+      {
+        "es": "bag",
+        "ar": "الحقيبة"
+      },
+      {
+        "es": "socks",
+        "ar": "الجوارب"
+      },
+      {
+        "es": "skirt",
+        "ar": "التنورة"
+      },
+      {
+        "es": "coat",
+        "ar": "المعطف"
+      },
+      {
+        "es": "street",
+        "ar": "الشارع"
+      },
+      {
+        "es": "city",
+        "ar": "المدينة"
+      },
+      {
+        "es": "shop",
+        "ar": "المتجر"
+      },
+      {
+        "es": "school",
+        "ar": "المدرسة"
+      },
+      {
+        "es": "bank",
+        "ar": "البنك"
+      },
+      {
+        "es": "pharmacy",
+        "ar": "الصيدلية"
+      },
+      {
+        "es": "park",
+        "ar": "الحديقة العامة"
+      },
+      {
+        "es": "underground",
+        "ar": "المترو"
+      },
+      {
+        "es": "bus",
+        "ar": "الحافلة"
+      },
+      {
+        "es": "taxi",
+        "ar": "سيارة الأجرة"
+      },
+      {
+        "es": "today",
+        "ar": "اليوم"
+      },
+      {
+        "es": "tomorrow",
+        "ar": "غداً"
+      },
+      {
+        "es": "yesterday",
+        "ar": "أمس"
+      },
+      {
+        "es": "morning",
+        "ar": "الصباح"
+      },
+      {
+        "es": "evening",
+        "ar": "المساء"
+      },
+      {
+        "es": "daytime",
+        "ar": "اليوم نهاراً"
+      },
+      {
+        "es": "night",
+        "ar": "الليل"
+      },
+      {
+        "es": "hour",
+        "ar": "الساعة"
+      },
+      {
+        "es": "week",
+        "ar": "الأسبوع"
+      },
+      {
+        "es": "month",
+        "ar": "الشهر"
+      },
+      {
+        "es": "be",
+        "ar": "يكون"
+      },
+      {
+        "es": "have",
+        "ar": "يمتلك"
+      },
+      {
+        "es": "go",
+        "ar": "يذهب"
+      },
+      {
+        "es": "come",
+        "ar": "يأتي"
+      },
+      {
+        "es": "do",
+        "ar": "يفعل"
+      },
+      {
+        "es": "eat",
+        "ar": "يأكل"
+      },
+      {
+        "es": "drink",
+        "ar": "يشرب"
+      },
+      {
+        "es": "speak",
+        "ar": "يتحدث"
+      },
+      {
+        "es": "listen",
+        "ar": "يستمع"
+      },
+      {
+        "es": "read",
+        "ar": "يقرأ"
+      },
+      {
+        "es": "big",
+        "ar": "كبير"
+      },
+      {
+        "es": "small",
+        "ar": "صغير"
+      },
+      {
+        "es": "good",
+        "ar": "جيد"
+      },
+      {
+        "es": "bad",
+        "ar": "سيئ"
+      },
+      {
+        "es": "hot",
+        "ar": "حار"
+      },
+      {
+        "es": "cold",
+        "ar": "بارد"
+      },
+      {
+        "es": "new",
+        "ar": "جديد"
+      },
+      {
+        "es": "old",
+        "ar": "قديم"
+      },
+      {
+        "es": "easy",
+        "ar": "سهل"
+      },
+      {
+        "es": "difficult",
+        "ar": "صعب"
+      },
+      {
+        "es": "sport",
+        "ar": "الرياضة"
+      },
+      {
+        "es": "music",
+        "ar": "الموسيقى"
+      },
+      {
+        "es": "film",
+        "ar": "الفيلم"
+      },
+      {
+        "es": "book",
+        "ar": "الكتاب"
+      },
+      {
+        "es": "dancing",
+        "ar": "الرقص"
+      },
+      {
+        "es": "drawing",
+        "ar": "الرسم"
+      },
+      {
+        "es": "swimming",
+        "ar": "السباحة"
+      },
+      {
+        "es": "football",
+        "ar": "كرة القدم"
+      },
+      {
+        "es": "photo",
+        "ar": "الصورة"
+      },
+      {
+        "es": "game",
+        "ar": "اللعبة"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "التحيات",
+        "cue": "hello",
+        "ar": "مرحباً",
+        "prompt": "Greet a neighbour in the morning."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "good evening",
+        "ar": "مساء الخير",
+        "prompt": "Greet a shop assistant in the evening."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "hi",
+        "ar": "أهلاً",
+        "prompt": "Greet a close friend informally."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "goodbye",
+        "ar": "إلى اللقاء",
+        "prompt": "Say goodbye to a classmate."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "thank you",
+        "ar": "شكراً",
+        "prompt": "Thank someone for helping you."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "please",
+        "ar": "من فضلك",
+        "prompt": "Ask for a glass of water politely."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "yes",
+        "ar": "نعم",
+        "prompt": "Accept an invitation with a short affirmative reply."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "no",
+        "ar": "لا",
+        "prompt": "Decline an offer with a short polite reply."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "excuse me",
+        "ar": "عفواً",
+        "prompt": "Get a stranger’s attention politely."
+      },
+      {
+        "topic": "التحيات",
+        "cue": "nice to meet you",
+        "ar": "تشرفت بمعرفتك",
+        "prompt": "Introduce yourself to a new classmate and say you are pleased to meet them."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "mother",
+        "ar": "الأم",
+        "prompt": "Say one thing about your mother."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "father",
+        "ar": "الأب",
+        "prompt": "Say one thing about your father."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "brother",
+        "ar": "الأخ",
+        "prompt": "Say one thing about your brother."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "sister",
+        "ar": "الأخت",
+        "prompt": "Say one thing about your sister."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "son",
+        "ar": "الابن",
+        "prompt": "Say one thing about your son."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "daughter",
+        "ar": "الابنة",
+        "prompt": "Say one thing about your daughter."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "family",
+        "ar": "العائلة",
+        "prompt": "Say one thing about your family."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "grandfather",
+        "ar": "الجد",
+        "prompt": "Say one thing about your grandfather."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "grandmother",
+        "ar": "الجدة",
+        "prompt": "Say one thing about your grandmother."
+      },
+      {
+        "topic": "الأسرة",
+        "cue": "friend",
+        "ar": "الصديق",
+        "prompt": "Say one thing about your friend."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "house",
+        "ar": "المنزل",
+        "prompt": "Describe where the house is in your home."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "room",
+        "ar": "الغرفة",
+        "prompt": "Describe where the room is in your home."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "kitchen",
+        "ar": "المطبخ",
+        "prompt": "Describe where the kitchen is in your home."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "door",
+        "ar": "الباب",
+        "prompt": "Describe where the door is in your home."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "window",
+        "ar": "النافذة",
+        "prompt": "Describe where the window is in your home."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "table",
+        "ar": "الطاولة",
+        "prompt": "Describe where the table is in your home."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "chair",
+        "ar": "الكرسي",
+        "prompt": "Describe where the chair is in your home."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "bed",
+        "ar": "السرير",
+        "prompt": "Describe where the bed is in your home."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "key",
+        "ar": "المفتاح",
+        "prompt": "Describe where the key is in your home."
+      },
+      {
+        "topic": "المنزل",
+        "cue": "lamp",
+        "ar": "المصباح",
+        "prompt": "Describe where the lamp is in your home."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "water",
+        "ar": "الماء",
+        "prompt": "At a café or shop, ask for or say whether you like water."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "bread",
+        "ar": "الخبز",
+        "prompt": "At a café or shop, ask for or say whether you like bread."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "milk",
+        "ar": "الحليب",
+        "prompt": "At a café or shop, ask for or say whether you like milk."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "tea",
+        "ar": "الشاي",
+        "prompt": "At a café or shop, ask for or say whether you like tea."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "coffee",
+        "ar": "القهوة",
+        "prompt": "At a café or shop, ask for or say whether you like coffee."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "cheese",
+        "ar": "الجبن",
+        "prompt": "At a café or shop, ask for or say whether you like cheese."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "apple",
+        "ar": "التفاحة",
+        "prompt": "At a café or shop, ask for or say whether you like apple."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "soup",
+        "ar": "الحساء",
+        "prompt": "At a café or shop, ask for or say whether you like soup."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "rice",
+        "ar": "الأرز",
+        "prompt": "At a café or shop, ask for or say whether you like rice."
+      },
+      {
+        "topic": "الطعام",
+        "cue": "egg",
+        "ar": "البيضة",
+        "prompt": "At a café or shop, ask for or say whether you like egg."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "shirt",
+        "ar": "القميص",
+        "prompt": "In a clothes shop, say what colour or size of shirt you want."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "trousers",
+        "ar": "البنطال",
+        "prompt": "In a clothes shop, say what colour or size of trousers you want."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "dress",
+        "ar": "الفستان",
+        "prompt": "In a clothes shop, say what colour or size of dress you want."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "jacket",
+        "ar": "السترة",
+        "prompt": "In a clothes shop, say what colour or size of jacket you want."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "shoes",
+        "ar": "الأحذية",
+        "prompt": "In a clothes shop, say what colour or size of shoes you want."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "hat",
+        "ar": "القبعة",
+        "prompt": "In a clothes shop, say what colour or size of hat you want."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "bag",
+        "ar": "الحقيبة",
+        "prompt": "In a clothes shop, say what colour or size of bag you want."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "socks",
+        "ar": "الجوارب",
+        "prompt": "In a clothes shop, say what colour or size of socks you want."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "skirt",
+        "ar": "التنورة",
+        "prompt": "In a clothes shop, say what colour or size of skirt you want."
+      },
+      {
+        "topic": "الملابس",
+        "cue": "coat",
+        "ar": "المعطف",
+        "prompt": "In a clothes shop, say what colour or size of coat you want."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "street",
+        "ar": "الشارع",
+        "prompt": "Ask for directions or talk about getting around town using “street”."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "city",
+        "ar": "المدينة",
+        "prompt": "Ask for directions or talk about getting around town using “city”."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "shop",
+        "ar": "المتجر",
+        "prompt": "Ask for directions or talk about getting around town using “shop”."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "school",
+        "ar": "المدرسة",
+        "prompt": "Ask for directions or talk about getting around town using “school”."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "bank",
+        "ar": "البنك",
+        "prompt": "Ask for directions or talk about getting around town using “bank”."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "pharmacy",
+        "ar": "الصيدلية",
+        "prompt": "Ask for directions or talk about getting around town using “pharmacy”."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "park",
+        "ar": "الحديقة العامة",
+        "prompt": "Ask for directions or talk about getting around town using “park”."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "underground",
+        "ar": "المترو",
+        "prompt": "Ask for directions or talk about getting around town using “underground”."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "bus",
+        "ar": "الحافلة",
+        "prompt": "Ask for directions or talk about getting around town using “bus”."
+      },
+      {
+        "topic": "المدينة",
+        "cue": "taxi",
+        "ar": "سيارة الأجرة",
+        "prompt": "Ask for directions or talk about getting around town using “taxi”."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "today",
+        "ar": "اليوم",
+        "prompt": "Tell a friend about a time or activity using “today”."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "tomorrow",
+        "ar": "غداً",
+        "prompt": "Tell a friend about a time or activity using “tomorrow”."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "yesterday",
+        "ar": "أمس",
+        "prompt": "Tell a friend about a time or activity using “yesterday”."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "morning",
+        "ar": "الصباح",
+        "prompt": "Tell a friend about a time or activity using “morning”."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "evening",
+        "ar": "المساء",
+        "prompt": "Tell a friend about a time or activity using “evening”."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "daytime",
+        "ar": "اليوم نهاراً",
+        "prompt": "Tell a friend about a time or activity using “daytime”."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "night",
+        "ar": "الليل",
+        "prompt": "Tell a friend about a time or activity using “night”."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "hour",
+        "ar": "الساعة",
+        "prompt": "Tell a friend about a time or activity using “hour”."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "week",
+        "ar": "الأسبوع",
+        "prompt": "Tell a friend about a time or activity using “week”."
+      },
+      {
+        "topic": "الوقت",
+        "cue": "month",
+        "ar": "الشهر",
+        "prompt": "Tell a friend about a time or activity using “month”."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "be",
+        "ar": "يكون",
+        "prompt": "Tell someone something about your day using the verb “be”."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "have",
+        "ar": "يمتلك",
+        "prompt": "Tell someone something about your day using the verb “have”."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "go",
+        "ar": "يذهب",
+        "prompt": "Tell someone something about your day using the verb “go”."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "come",
+        "ar": "يأتي",
+        "prompt": "Tell someone something about your day using the verb “come”."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "do",
+        "ar": "يفعل",
+        "prompt": "Tell someone something about your day using the verb “do”."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "eat",
+        "ar": "يأكل",
+        "prompt": "Tell someone something about your day using the verb “eat”."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "drink",
+        "ar": "يشرب",
+        "prompt": "Tell someone something about your day using the verb “drink”."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "speak",
+        "ar": "يتحدث",
+        "prompt": "Tell someone something about your day using the verb “speak”."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "listen",
+        "ar": "يستمع",
+        "prompt": "Tell someone something about your day using the verb “listen”."
+      },
+      {
+        "topic": "الأفعال",
+        "cue": "read",
+        "ar": "يقرأ",
+        "prompt": "Tell someone something about your day using the verb “read”."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "big",
+        "ar": "كبير",
+        "prompt": "Describe a thing or a place using the adjective “big”."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "small",
+        "ar": "صغير",
+        "prompt": "Describe a thing or a place using the adjective “small”."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "good",
+        "ar": "جيد",
+        "prompt": "Describe a thing or a place using the adjective “good”."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "bad",
+        "ar": "سيئ",
+        "prompt": "Describe a thing or a place using the adjective “bad”."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "hot",
+        "ar": "حار",
+        "prompt": "Describe a thing or a place using the adjective “hot”."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "cold",
+        "ar": "بارد",
+        "prompt": "Describe a thing or a place using the adjective “cold”."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "new",
+        "ar": "جديد",
+        "prompt": "Describe a thing or a place using the adjective “new”."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "old",
+        "ar": "قديم",
+        "prompt": "Describe a thing or a place using the adjective “old”."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "easy",
+        "ar": "سهل",
+        "prompt": "Describe a thing or a place using the adjective “easy”."
+      },
+      {
+        "topic": "الصفات",
+        "cue": "difficult",
+        "ar": "صعب",
+        "prompt": "Describe a thing or a place using the adjective “difficult”."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "sport",
+        "ar": "الرياضة",
+        "prompt": "Talk about your interests. Use “sport” in a short sentence."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "music",
+        "ar": "الموسيقى",
+        "prompt": "Talk about your interests. Use “music” in a short sentence."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "film",
+        "ar": "الفيلم",
+        "prompt": "Talk about your interests. Use “film” in a short sentence."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "book",
+        "ar": "الكتاب",
+        "prompt": "Talk about your interests. Use “book” in a short sentence."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "dancing",
+        "ar": "الرقص",
+        "prompt": "Talk about your interests. Use “dancing” in a short sentence."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "drawing",
+        "ar": "الرسم",
+        "prompt": "Talk about your interests. Use “drawing” in a short sentence."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "swimming",
+        "ar": "السباحة",
+        "prompt": "Talk about your interests. Use “swimming” in a short sentence."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "football",
+        "ar": "كرة القدم",
+        "prompt": "Talk about your interests. Use “football” in a short sentence."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "photo",
+        "ar": "الصورة",
+        "prompt": "Talk about your interests. Use “photo” in a short sentence."
+      },
+      {
+        "topic": "الهوايات",
+        "cue": "game",
+        "ar": "اللعبة",
+        "prompt": "Talk about your interests. Use “game” in a short sentence."
+      }
+    ]
+  },
+  "A2": {
+    "vocab": [
+      {
+        "es": "ticket",
+        "ar": "التذكرة"
+      },
+      {
+        "es": "passport",
+        "ar": "جواز السفر"
+      },
+      {
+        "es": "suitcase",
+        "ar": "حقيبة السفر"
+      },
+      {
+        "es": "departure",
+        "ar": "المغادرة"
+      },
+      {
+        "es": "arrival",
+        "ar": "الوصول"
+      },
+      {
+        "es": "station",
+        "ar": "المحطة"
+      },
+      {
+        "es": "airport",
+        "ar": "المطار"
+      },
+      {
+        "es": "platform",
+        "ar": "رصيف المحطة"
+      },
+      {
+        "es": "delay",
+        "ar": "التأخير"
+      },
+      {
+        "es": "reservation",
+        "ar": "الحجز"
+      },
+      {
+        "es": "reception",
+        "ar": "الاستقبال"
+      },
+      {
+        "es": "lift",
+        "ar": "المصعد"
+      },
+      {
+        "es": "stay",
+        "ar": "الإقامة"
+      },
+      {
+        "es": "double room",
+        "ar": "غرفة مزدوجة"
+      },
+      {
+        "es": "breakfast",
+        "ar": "الإفطار"
+      },
+      {
+        "es": "shower",
+        "ar": "الدش"
+      },
+      {
+        "es": "towel",
+        "ar": "المنشفة"
+      },
+      {
+        "es": "balcony",
+        "ar": "الشرفة"
+      },
+      {
+        "es": "invoice",
+        "ar": "الفاتورة"
+      },
+      {
+        "es": "air conditioning",
+        "ar": "تكييف الهواء"
+      },
+      {
+        "es": "doctor",
+        "ar": "الطبيب"
+      },
+      {
+        "es": "fever",
+        "ar": "الحمى"
+      },
+      {
+        "es": "cough",
+        "ar": "السعال"
+      },
+      {
+        "es": "a cold",
+        "ar": "الزكام"
+      },
+      {
+        "es": "pain",
+        "ar": "الألم"
+      },
+      {
+        "es": "medicine",
+        "ar": "الدواء"
+      },
+      {
+        "es": "prescription",
+        "ar": "الوصفة الطبية"
+      },
+      {
+        "es": "appointment",
+        "ar": "الموعد"
+      },
+      {
+        "es": "tiredness",
+        "ar": "الإرهاق"
+      },
+      {
+        "es": "rest",
+        "ar": "الراحة"
+      },
+      {
+        "es": "menu",
+        "ar": "قائمة الطعام"
+      },
+      {
+        "es": "starter",
+        "ar": "المقبلات"
+      },
+      {
+        "es": "main course",
+        "ar": "الطبق الرئيسي"
+      },
+      {
+        "es": "dessert",
+        "ar": "التحلية"
+      },
+      {
+        "es": "bill",
+        "ar": "الحساب"
+      },
+      {
+        "es": "waiter",
+        "ar": "النادل"
+      },
+      {
+        "es": "fork",
+        "ar": "الشوكة"
+      },
+      {
+        "es": "knife",
+        "ar": "السكين"
+      },
+      {
+        "es": "spoon",
+        "ar": "الملعقة"
+      },
+      {
+        "es": "tip",
+        "ar": "البقشيش"
+      },
+      {
+        "es": "size",
+        "ar": "المقاس"
+      },
+      {
+        "es": "shoe size",
+        "ar": "مقاس الحذاء"
+      },
+      {
+        "es": "checkout",
+        "ar": "صندوق الدفع"
+      },
+      {
+        "es": "discount",
+        "ar": "التخفيض"
+      },
+      {
+        "es": "change",
+        "ar": "الفكة"
+      },
+      {
+        "es": "receipt",
+        "ar": "الإيصال"
+      },
+      {
+        "es": "refund",
+        "ar": "استرداد المال"
+      },
+      {
+        "es": "try on",
+        "ar": "يجرّب"
+      },
+      {
+        "es": "exchange",
+        "ar": "يستبدل"
+      },
+      {
+        "es": "cost",
+        "ar": "يكلّف"
+      },
+      {
+        "es": "sun",
+        "ar": "الشمس"
+      },
+      {
+        "es": "rain",
+        "ar": "المطر"
+      },
+      {
+        "es": "snow",
+        "ar": "الثلج"
+      },
+      {
+        "es": "wind",
+        "ar": "الرياح"
+      },
+      {
+        "es": "cloud",
+        "ar": "السحابة"
+      },
+      {
+        "es": "thunderstorm",
+        "ar": "العاصفة الرعدية"
+      },
+      {
+        "es": "temperature",
+        "ar": "درجة الحرارة"
+      },
+      {
+        "es": "spring",
+        "ar": "الربيع"
+      },
+      {
+        "es": "summer",
+        "ar": "الصيف"
+      },
+      {
+        "es": "autumn",
+        "ar": "الخريف"
+      },
+      {
+        "es": "occupation",
+        "ar": "المهنة"
+      },
+      {
+        "es": "office",
+        "ar": "المكتب"
+      },
+      {
+        "es": "colleague",
+        "ar": "الزميل"
+      },
+      {
+        "es": "salary",
+        "ar": "الراتب"
+      },
+      {
+        "es": "employer",
+        "ar": "رب العمل"
+      },
+      {
+        "es": "meeting",
+        "ar": "الاجتماع"
+      },
+      {
+        "es": "leave",
+        "ar": "الإجازة"
+      },
+      {
+        "es": "schedule",
+        "ar": "جدول المواعيد"
+      },
+      {
+        "es": "customer",
+        "ar": "العميل"
+      },
+      {
+        "es": "contract",
+        "ar": "العقد"
+      },
+      {
+        "es": "course",
+        "ar": "الدرس"
+      },
+      {
+        "es": "exercise",
+        "ar": "التمرين"
+      },
+      {
+        "es": "homework",
+        "ar": "الواجب"
+      },
+      {
+        "es": "grade",
+        "ar": "الدرجة"
+      },
+      {
+        "es": "exam",
+        "ar": "الامتحان"
+      },
+      {
+        "es": "notebook",
+        "ar": "الدفتر"
+      },
+      {
+        "es": "dictionary",
+        "ar": "القاموس"
+      },
+      {
+        "es": "lesson",
+        "ar": "الحصة"
+      },
+      {
+        "es": "rule",
+        "ar": "القاعدة"
+      },
+      {
+        "es": "library",
+        "ar": "المكتبة"
+      },
+      {
+        "es": "message",
+        "ar": "الرسالة"
+      },
+      {
+        "es": "address",
+        "ar": "العنوان"
+      },
+      {
+        "es": "number",
+        "ar": "الرقم"
+      },
+      {
+        "es": "phone",
+        "ar": "الهاتف"
+      },
+      {
+        "es": "email",
+        "ar": "البريد الإلكتروني"
+      },
+      {
+        "es": "password",
+        "ar": "كلمة المرور"
+      },
+      {
+        "es": "network",
+        "ar": "الشبكة"
+      },
+      {
+        "es": "call",
+        "ar": "يتصل"
+      },
+      {
+        "es": "send",
+        "ar": "يرسل"
+      },
+      {
+        "es": "reply",
+        "ar": "يجيب"
+      },
+      {
+        "es": "happy",
+        "ar": "سعيد"
+      },
+      {
+        "es": "sad",
+        "ar": "حزين"
+      },
+      {
+        "es": "worried",
+        "ar": "قلق"
+      },
+      {
+        "es": "surprised",
+        "ar": "متفاجئ"
+      },
+      {
+        "es": "proud",
+        "ar": "فخور"
+      },
+      {
+        "es": "shy",
+        "ar": "خجول"
+      },
+      {
+        "es": "pleased",
+        "ar": "مسرور"
+      },
+      {
+        "es": "disappointed",
+        "ar": "محبط"
+      },
+      {
+        "es": "calm",
+        "ar": "هادئ"
+      },
+      {
+        "es": "in a hurry",
+        "ar": "مستعجل"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "السفر",
+        "cue": "ticket",
+        "ar": "التذكرة",
+        "prompt": "Imagine a situation involving at a station or airport. Use “ticket” and add a detail."
+      },
+      {
+        "topic": "السفر",
+        "cue": "passport",
+        "ar": "جواز السفر",
+        "prompt": "Make a polite request or explain a need in a situation involving at a station or airport, using “passport”."
+      },
+      {
+        "topic": "السفر",
+        "cue": "suitcase",
+        "ar": "حقيبة السفر",
+        "prompt": "Tell a friend about a past experience involving “suitcase” in the context of at a station or airport."
+      },
+      {
+        "topic": "السفر",
+        "cue": "departure",
+        "ar": "المغادرة",
+        "prompt": "Ask a question and give a possible answer about “departure” in a situation involving at a station or airport."
+      },
+      {
+        "topic": "السفر",
+        "cue": "arrival",
+        "ar": "الوصول",
+        "prompt": "Describe a small problem involving “arrival” in the context of at a station or airport and suggest what to do."
+      },
+      {
+        "topic": "السفر",
+        "cue": "station",
+        "ar": "المحطة",
+        "prompt": "Explain to someone what you would like to do about “station” in the context of at a station or airport."
+      },
+      {
+        "topic": "السفر",
+        "cue": "airport",
+        "ar": "المطار",
+        "prompt": "Compare two possibilities involving “airport” in the context of at a station or airport."
+      },
+      {
+        "topic": "السفر",
+        "cue": "platform",
+        "ar": "رصيف المحطة",
+        "prompt": "Explain a plan involving “platform” in the context of at a station or airport, giving a reason."
+      },
+      {
+        "topic": "السفر",
+        "cue": "delay",
+        "ar": "التأخير",
+        "prompt": "Tell someone how you feel about a situation involving “delay” in the context of at a station or airport."
+      },
+      {
+        "topic": "السفر",
+        "cue": "reservation",
+        "ar": "الحجز",
+        "prompt": "Act out two lines of a conversation involving “reservation” in the context of at a station or airport."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "reception",
+        "ar": "الاستقبال",
+        "prompt": "Imagine a situation involving at a hotel. Use “reception” and add a detail."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "lift",
+        "ar": "المصعد",
+        "prompt": "Make a polite request or explain a need in a situation involving at a hotel, using “lift”."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "stay",
+        "ar": "الإقامة",
+        "prompt": "Tell a friend about a past experience involving “stay” in the context of at a hotel."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "double room",
+        "ar": "غرفة مزدوجة",
+        "prompt": "Ask a question and give a possible answer about “double room” in a situation involving at a hotel."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "breakfast",
+        "ar": "الإفطار",
+        "prompt": "Describe a small problem involving “breakfast” in the context of at a hotel and suggest what to do."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "shower",
+        "ar": "الدش",
+        "prompt": "Explain to someone what you would like to do about “shower” in the context of at a hotel."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "towel",
+        "ar": "المنشفة",
+        "prompt": "Compare two possibilities involving “towel” in the context of at a hotel."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "balcony",
+        "ar": "الشرفة",
+        "prompt": "Explain a plan involving “balcony” in the context of at a hotel, giving a reason."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "invoice",
+        "ar": "الفاتورة",
+        "prompt": "Tell someone how you feel about a situation involving “invoice” in the context of at a hotel."
+      },
+      {
+        "topic": "الإقامة",
+        "cue": "air conditioning",
+        "ar": "تكييف الهواء",
+        "prompt": "Act out two lines of a conversation involving “air conditioning” in the context of at a hotel."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "doctor",
+        "ar": "الطبيب",
+        "prompt": "Imagine a situation involving at a doctor’s surgery. Use “doctor” and add a detail."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "fever",
+        "ar": "الحمى",
+        "prompt": "Make a polite request or explain a need in a situation involving at a doctor’s surgery, using “fever”."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "cough",
+        "ar": "السعال",
+        "prompt": "Tell a friend about a past experience involving “cough” in the context of at a doctor’s surgery."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "a cold",
+        "ar": "الزكام",
+        "prompt": "Ask a question and give a possible answer about “a cold” in a situation involving at a doctor’s surgery."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "pain",
+        "ar": "الألم",
+        "prompt": "Describe a small problem involving “pain” in the context of at a doctor’s surgery and suggest what to do."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "medicine",
+        "ar": "الدواء",
+        "prompt": "Explain to someone what you would like to do about “medicine” in the context of at a doctor’s surgery."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "prescription",
+        "ar": "الوصفة الطبية",
+        "prompt": "Compare two possibilities involving “prescription” in the context of at a doctor’s surgery."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "appointment",
+        "ar": "الموعد",
+        "prompt": "Explain a plan involving “appointment” in the context of at a doctor’s surgery, giving a reason."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "tiredness",
+        "ar": "الإرهاق",
+        "prompt": "Tell someone how you feel about a situation involving “tiredness” in the context of at a doctor’s surgery."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "rest",
+        "ar": "الراحة",
+        "prompt": "Act out two lines of a conversation involving “rest” in the context of at a doctor’s surgery."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "menu",
+        "ar": "قائمة الطعام",
+        "prompt": "Imagine a situation involving at a restaurant. Use “menu” and add a detail."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "starter",
+        "ar": "المقبلات",
+        "prompt": "Make a polite request or explain a need in a situation involving at a restaurant, using “starter”."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "main course",
+        "ar": "الطبق الرئيسي",
+        "prompt": "Tell a friend about a past experience involving “main course” in the context of at a restaurant."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "dessert",
+        "ar": "التحلية",
+        "prompt": "Ask a question and give a possible answer about “dessert” in a situation involving at a restaurant."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "bill",
+        "ar": "الحساب",
+        "prompt": "Describe a small problem involving “bill” in the context of at a restaurant and suggest what to do."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "waiter",
+        "ar": "النادل",
+        "prompt": "Explain to someone what you would like to do about “waiter” in the context of at a restaurant."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "fork",
+        "ar": "الشوكة",
+        "prompt": "Compare two possibilities involving “fork” in the context of at a restaurant."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "knife",
+        "ar": "السكين",
+        "prompt": "Explain a plan involving “knife” in the context of at a restaurant, giving a reason."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "spoon",
+        "ar": "الملعقة",
+        "prompt": "Tell someone how you feel about a situation involving “spoon” in the context of at a restaurant."
+      },
+      {
+        "topic": "المطعم",
+        "cue": "tip",
+        "ar": "البقشيش",
+        "prompt": "Act out two lines of a conversation involving “tip” in the context of at a restaurant."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "size",
+        "ar": "المقاس",
+        "prompt": "Imagine a situation involving shopping or returning a purchase. Use “size” and add a detail."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "shoe size",
+        "ar": "مقاس الحذاء",
+        "prompt": "Make a polite request or explain a need in a situation involving shopping or returning a purchase, using “shoe size”."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "checkout",
+        "ar": "صندوق الدفع",
+        "prompt": "Tell a friend about a past experience involving “checkout” in the context of shopping or returning a purchase."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "discount",
+        "ar": "التخفيض",
+        "prompt": "Ask a question and give a possible answer about “discount” in a situation involving shopping or returning a purchase."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "change",
+        "ar": "الفكة",
+        "prompt": "Describe a small problem involving “change” in the context of shopping or returning a purchase and suggest what to do."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "receipt",
+        "ar": "الإيصال",
+        "prompt": "Explain to someone what you would like to do about “receipt” in the context of shopping or returning a purchase."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "refund",
+        "ar": "استرداد المال",
+        "prompt": "Compare two possibilities involving “refund” in the context of shopping or returning a purchase."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "try on",
+        "ar": "يجرّب",
+        "prompt": "Explain a plan involving “try on” in the context of shopping or returning a purchase, giving a reason."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "exchange",
+        "ar": "يستبدل",
+        "prompt": "Tell someone how you feel about a situation involving “exchange” in the context of shopping or returning a purchase."
+      },
+      {
+        "topic": "التسوق",
+        "cue": "cost",
+        "ar": "يكلّف",
+        "prompt": "Act out two lines of a conversation involving “cost” in the context of shopping or returning a purchase."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "sun",
+        "ar": "الشمس",
+        "prompt": "Imagine a situation involving talking about the weather. Use “sun” and add a detail."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "rain",
+        "ar": "المطر",
+        "prompt": "Make a polite request or explain a need in a situation involving talking about the weather, using “rain”."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "snow",
+        "ar": "الثلج",
+        "prompt": "Tell a friend about a past experience involving “snow” in the context of talking about the weather."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "wind",
+        "ar": "الرياح",
+        "prompt": "Ask a question and give a possible answer about “wind” in a situation involving talking about the weather."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "cloud",
+        "ar": "السحابة",
+        "prompt": "Describe a small problem involving “cloud” in the context of talking about the weather and suggest what to do."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "thunderstorm",
+        "ar": "العاصفة الرعدية",
+        "prompt": "Explain to someone what you would like to do about “thunderstorm” in the context of talking about the weather."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "temperature",
+        "ar": "درجة الحرارة",
+        "prompt": "Compare two possibilities involving “temperature” in the context of talking about the weather."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "spring",
+        "ar": "الربيع",
+        "prompt": "Explain a plan involving “spring” in the context of talking about the weather, giving a reason."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "summer",
+        "ar": "الصيف",
+        "prompt": "Tell someone how you feel about a situation involving “summer” in the context of talking about the weather."
+      },
+      {
+        "topic": "الطقس",
+        "cue": "autumn",
+        "ar": "الخريف",
+        "prompt": "Act out two lines of a conversation involving “autumn” in the context of talking about the weather."
+      },
+      {
+        "topic": "العمل",
+        "cue": "occupation",
+        "ar": "المهنة",
+        "prompt": "Imagine a situation involving at work. Use “occupation” and add a detail."
+      },
+      {
+        "topic": "العمل",
+        "cue": "office",
+        "ar": "المكتب",
+        "prompt": "Make a polite request or explain a need in a situation involving at work, using “office”."
+      },
+      {
+        "topic": "العمل",
+        "cue": "colleague",
+        "ar": "الزميل",
+        "prompt": "Tell a friend about a past experience involving “colleague” in the context of at work."
+      },
+      {
+        "topic": "العمل",
+        "cue": "salary",
+        "ar": "الراتب",
+        "prompt": "Ask a question and give a possible answer about “salary” in a situation involving at work."
+      },
+      {
+        "topic": "العمل",
+        "cue": "employer",
+        "ar": "رب العمل",
+        "prompt": "Describe a small problem involving “employer” in the context of at work and suggest what to do."
+      },
+      {
+        "topic": "العمل",
+        "cue": "meeting",
+        "ar": "الاجتماع",
+        "prompt": "Explain to someone what you would like to do about “meeting” in the context of at work."
+      },
+      {
+        "topic": "العمل",
+        "cue": "leave",
+        "ar": "الإجازة",
+        "prompt": "Compare two possibilities involving “leave” in the context of at work."
+      },
+      {
+        "topic": "العمل",
+        "cue": "schedule",
+        "ar": "جدول المواعيد",
+        "prompt": "Explain a plan involving “schedule” in the context of at work, giving a reason."
+      },
+      {
+        "topic": "العمل",
+        "cue": "customer",
+        "ar": "العميل",
+        "prompt": "Tell someone how you feel about a situation involving “customer” in the context of at work."
+      },
+      {
+        "topic": "العمل",
+        "cue": "contract",
+        "ar": "العقد",
+        "prompt": "Act out two lines of a conversation involving “contract” in the context of at work."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "course",
+        "ar": "الدرس",
+        "prompt": "Imagine a situation involving in a language class. Use “course” and add a detail."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "exercise",
+        "ar": "التمرين",
+        "prompt": "Make a polite request or explain a need in a situation involving in a language class, using “exercise”."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "homework",
+        "ar": "الواجب",
+        "prompt": "Tell a friend about a past experience involving “homework” in the context of in a language class."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "grade",
+        "ar": "الدرجة",
+        "prompt": "Ask a question and give a possible answer about “grade” in a situation involving in a language class."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "exam",
+        "ar": "الامتحان",
+        "prompt": "Describe a small problem involving “exam” in the context of in a language class and suggest what to do."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "notebook",
+        "ar": "الدفتر",
+        "prompt": "Explain to someone what you would like to do about “notebook” in the context of in a language class."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "dictionary",
+        "ar": "القاموس",
+        "prompt": "Compare two possibilities involving “dictionary” in the context of in a language class."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "lesson",
+        "ar": "الحصة",
+        "prompt": "Explain a plan involving “lesson” in the context of in a language class, giving a reason."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "rule",
+        "ar": "القاعدة",
+        "prompt": "Tell someone how you feel about a situation involving “rule” in the context of in a language class."
+      },
+      {
+        "topic": "الدراسة",
+        "cue": "library",
+        "ar": "المكتبة",
+        "prompt": "Act out two lines of a conversation involving “library” in the context of in a language class."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "message",
+        "ar": "الرسالة",
+        "prompt": "Imagine a situation involving using a phone or computer. Use “message” and add a detail."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "address",
+        "ar": "العنوان",
+        "prompt": "Make a polite request or explain a need in a situation involving using a phone or computer, using “address”."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "number",
+        "ar": "الرقم",
+        "prompt": "Tell a friend about a past experience involving “number” in the context of using a phone or computer."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "phone",
+        "ar": "الهاتف",
+        "prompt": "Ask a question and give a possible answer about “phone” in a situation involving using a phone or computer."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "email",
+        "ar": "البريد الإلكتروني",
+        "prompt": "Describe a small problem involving “email” in the context of using a phone or computer and suggest what to do."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "password",
+        "ar": "كلمة المرور",
+        "prompt": "Explain to someone what you would like to do about “password” in the context of using a phone or computer."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "network",
+        "ar": "الشبكة",
+        "prompt": "Compare two possibilities involving “network” in the context of using a phone or computer."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "call",
+        "ar": "يتصل",
+        "prompt": "Explain a plan involving “call” in the context of using a phone or computer, giving a reason."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "send",
+        "ar": "يرسل",
+        "prompt": "Tell someone how you feel about a situation involving “send” in the context of using a phone or computer."
+      },
+      {
+        "topic": "التواصل",
+        "cue": "reply",
+        "ar": "يجيب",
+        "prompt": "Act out two lines of a conversation involving “reply” in the context of using a phone or computer."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "happy",
+        "ar": "سعيد",
+        "prompt": "Imagine a situation involving talking about feelings. Use “happy” and add a detail."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "sad",
+        "ar": "حزين",
+        "prompt": "Make a polite request or explain a need in a situation involving talking about feelings, using “sad”."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "worried",
+        "ar": "قلق",
+        "prompt": "Tell a friend about a past experience involving “worried” in the context of talking about feelings."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "surprised",
+        "ar": "متفاجئ",
+        "prompt": "Ask a question and give a possible answer about “surprised” in a situation involving talking about feelings."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "proud",
+        "ar": "فخور",
+        "prompt": "Describe a small problem involving “proud” in the context of talking about feelings and suggest what to do."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "shy",
+        "ar": "خجول",
+        "prompt": "Explain to someone what you would like to do about “shy” in the context of talking about feelings."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "pleased",
+        "ar": "مسرور",
+        "prompt": "Compare two possibilities involving “pleased” in the context of talking about feelings."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "disappointed",
+        "ar": "محبط",
+        "prompt": "Explain a plan involving “disappointed” in the context of talking about feelings, giving a reason."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "calm",
+        "ar": "هادئ",
+        "prompt": "Tell someone how you feel about a situation involving “calm” in the context of talking about feelings."
+      },
+      {
+        "topic": "المشاعر",
+        "cue": "in a hurry",
+        "ar": "مستعجل",
+        "prompt": "Act out two lines of a conversation involving “in a hurry” in the context of talking about feelings."
+      }
+    ]
+  },
+  "B1": {
+    "vocab": [
+      {
+        "es": "experience",
+        "ar": "التجربة"
+      },
+      {
+        "es": "memory",
+        "ar": "الذكرى"
+      },
+      {
+        "es": "habit",
+        "ar": "العادة"
+      },
+      {
+        "es": "transformation",
+        "ar": "التغيير"
+      },
+      {
+        "es": "challenge",
+        "ar": "التحدي"
+      },
+      {
+        "es": "success",
+        "ar": "النجاح"
+      },
+      {
+        "es": "failure",
+        "ar": "الفشل"
+      },
+      {
+        "es": "progress",
+        "ar": "التقدم"
+      },
+      {
+        "es": "adventure",
+        "ar": "المغامرة"
+      },
+      {
+        "es": "journey",
+        "ar": "المسار"
+      },
+      {
+        "es": "trust",
+        "ar": "الثقة"
+      },
+      {
+        "es": "respect",
+        "ar": "الاحترام"
+      },
+      {
+        "es": "support",
+        "ar": "الدعم"
+      },
+      {
+        "es": "quarrel",
+        "ar": "الشجار"
+      },
+      {
+        "es": "promise",
+        "ar": "الوعد"
+      },
+      {
+        "es": "advice",
+        "ar": "النصيحة"
+      },
+      {
+        "es": "encounter",
+        "ar": "اللقاء"
+      },
+      {
+        "es": "mutual help",
+        "ar": "المساعدة المتبادلة"
+      },
+      {
+        "es": "patience",
+        "ar": "الصبر"
+      },
+      {
+        "es": "solidarity",
+        "ar": "التضامن"
+      },
+      {
+        "es": "job application",
+        "ar": "طلب التوظيف"
+      },
+      {
+        "es": "interview",
+        "ar": "المقابلة"
+      },
+      {
+        "es": "skill",
+        "ar": "المهارة"
+      },
+      {
+        "es": "training",
+        "ar": "التدريب"
+      },
+      {
+        "es": "responsibility",
+        "ar": "المسؤولية"
+      },
+      {
+        "es": "task",
+        "ar": "المهمة"
+      },
+      {
+        "es": "goal",
+        "ar": "الهدف"
+      },
+      {
+        "es": "internship",
+        "ar": "التدريب العملي"
+      },
+      {
+        "es": "unemployment",
+        "ar": "البطالة"
+      },
+      {
+        "es": "project",
+        "ar": "المشروع"
+      },
+      {
+        "es": "pollution",
+        "ar": "التلوث"
+      },
+      {
+        "es": "waste",
+        "ar": "النفاية"
+      },
+      {
+        "es": "sorting",
+        "ar": "الفرز"
+      },
+      {
+        "es": "recycling",
+        "ar": "إعادة التدوير"
+      },
+      {
+        "es": "energy",
+        "ar": "الطاقة"
+      },
+      {
+        "es": "forest",
+        "ar": "الغابة"
+      },
+      {
+        "es": "planet",
+        "ar": "الكوكب"
+      },
+      {
+        "es": "resource",
+        "ar": "المورد"
+      },
+      {
+        "es": "climate",
+        "ar": "المناخ"
+      },
+      {
+        "es": "protection",
+        "ar": "الحماية"
+      },
+      {
+        "es": "app",
+        "ar": "التطبيق"
+      },
+      {
+        "es": "software",
+        "ar": "البرنامج"
+      },
+      {
+        "es": "file",
+        "ar": "الملف"
+      },
+      {
+        "es": "screen",
+        "ar": "الشاشة"
+      },
+      {
+        "es": "connection",
+        "ar": "الاتصال"
+      },
+      {
+        "es": "search",
+        "ar": "البحث"
+      },
+      {
+        "es": "download",
+        "ar": "التنزيل"
+      },
+      {
+        "es": "update",
+        "ar": "التحديث"
+      },
+      {
+        "es": "breakdown",
+        "ar": "العطل"
+      },
+      {
+        "es": "security",
+        "ar": "الأمان"
+      },
+      {
+        "es": "neighbourhood",
+        "ar": "الحي"
+      },
+      {
+        "es": "vicinity",
+        "ar": "الجوار"
+      },
+      {
+        "es": "volunteer",
+        "ar": "المتطوع"
+      },
+      {
+        "es": "association",
+        "ar": "الجمعية"
+      },
+      {
+        "es": "equality",
+        "ar": "المساواة"
+      },
+      {
+        "es": "freedom",
+        "ar": "الحرية"
+      },
+      {
+        "es": "diversity",
+        "ar": "التنوع"
+      },
+      {
+        "es": "tradition",
+        "ar": "التقاليد"
+      },
+      {
+        "es": "custom",
+        "ar": "العرف"
+      },
+      {
+        "es": "welcome",
+        "ar": "الترحيب"
+      },
+      {
+        "es": "article",
+        "ar": "المقال"
+      },
+      {
+        "es": "news report",
+        "ar": "التقرير الصحفي"
+      },
+      {
+        "es": "newspaper",
+        "ar": "الصحيفة"
+      },
+      {
+        "es": "advertisement",
+        "ar": "الإعلان"
+      },
+      {
+        "es": "channel",
+        "ar": "القناة"
+      },
+      {
+        "es": "testimony",
+        "ar": "الشهادة"
+      },
+      {
+        "es": "source",
+        "ar": "المصدر"
+      },
+      {
+        "es": "information",
+        "ar": "المعلومة"
+      },
+      {
+        "es": "rumour",
+        "ar": "الشائعة"
+      },
+      {
+        "es": "headline",
+        "ar": "العنوان الرئيسي"
+      },
+      {
+        "es": "budget",
+        "ar": "الميزانية"
+      },
+      {
+        "es": "expense",
+        "ar": "النفقة"
+      },
+      {
+        "es": "economy",
+        "ar": "الاقتصاد"
+      },
+      {
+        "es": "rent",
+        "ar": "الإيجار"
+      },
+      {
+        "es": "savings",
+        "ar": "الادخار"
+      },
+      {
+        "es": "debt",
+        "ar": "الدين"
+      },
+      {
+        "es": "price",
+        "ar": "السعر"
+      },
+      {
+        "es": "income",
+        "ar": "الدخل"
+      },
+      {
+        "es": "increase",
+        "ar": "الارتفاع"
+      },
+      {
+        "es": "decrease",
+        "ar": "الانخفاض"
+      },
+      {
+        "es": "complaint",
+        "ar": "الشكوى"
+      },
+      {
+        "es": "solution",
+        "ar": "الحل"
+      },
+      {
+        "es": "mistake",
+        "ar": "الخطأ"
+      },
+      {
+        "es": "misunderstanding",
+        "ar": "سوء الفهم"
+      },
+      {
+        "es": "choice",
+        "ar": "الاختيار"
+      },
+      {
+        "es": "opinion",
+        "ar": "الرأي"
+      },
+      {
+        "es": "decision",
+        "ar": "القرار"
+      },
+      {
+        "es": "consequence",
+        "ar": "النتيجة"
+      },
+      {
+        "es": "cause",
+        "ar": "السبب"
+      },
+      {
+        "es": "risk",
+        "ar": "المخاطرة"
+      },
+      {
+        "es": "yet",
+        "ar": "ومع ذلك"
+      },
+      {
+        "es": "besides",
+        "ar": "فضلاً عن ذلك"
+      },
+      {
+        "es": "by contrast",
+        "ar": "في المقابل"
+      },
+      {
+        "es": "from now on",
+        "ar": "من الآن فصاعداً"
+      },
+      {
+        "es": "previously",
+        "ar": "سابقاً"
+      },
+      {
+        "es": "approximately",
+        "ar": "تقريباً"
+      },
+      {
+        "es": "more",
+        "ar": "أكثر"
+      },
+      {
+        "es": "rarely",
+        "ar": "نادراً"
+      },
+      {
+        "es": "particularly",
+        "ar": "على وجه الخصوص"
+      },
+      {
+        "es": "eventually",
+        "ar": "في النهاية"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "التجارب",
+        "cue": "experience",
+        "ar": "التجربة",
+        "prompt": "Describe a personal experience related to personal experiences. Use “experience” and explain what you learnt."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "memory",
+        "ar": "الذكرى",
+        "prompt": "Give advice to someone dealing with personal experiences, using “memory”."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "habit",
+        "ar": "العادة",
+        "prompt": "Explain an advantage and a drawback of a situation involving “habit” in the context of personal experiences."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "transformation",
+        "ar": "التغيير",
+        "prompt": "Describe a problem involving “transformation” in personal experiences and suggest a practical solution."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "challenge",
+        "ar": "التحدي",
+        "prompt": "Tell a short story about personal experiences that includes “challenge” and a clear outcome."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "success",
+        "ar": "النجاح",
+        "prompt": "Give your opinion on personal experiences, using “success” and a concrete example."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "failure",
+        "ar": "الفشل",
+        "prompt": "Compare two approaches to personal experiences and use “failure” in your explanation."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "progress",
+        "ar": "التقدم",
+        "prompt": "Imagine explaining personal experiences to a new colleague. Include “progress” and a useful example."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "adventure",
+        "ar": "المغامرة",
+        "prompt": "Talk about a recent change related to personal experiences, using “adventure”."
+      },
+      {
+        "topic": "التجارب",
+        "cue": "journey",
+        "ar": "المسار",
+        "prompt": "Describe a future goal connected to personal experiences and use “journey” in your response."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "trust",
+        "ar": "الثقة",
+        "prompt": "Describe a personal experience related to relationships and friendship. Use “trust” and explain what you learnt."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "respect",
+        "ar": "الاحترام",
+        "prompt": "Give advice to someone dealing with relationships and friendship, using “respect”."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "support",
+        "ar": "الدعم",
+        "prompt": "Explain an advantage and a drawback of a situation involving “support” in the context of relationships and friendship."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "quarrel",
+        "ar": "الشجار",
+        "prompt": "Describe a problem involving “quarrel” in relationships and friendship and suggest a practical solution."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "promise",
+        "ar": "الوعد",
+        "prompt": "Tell a short story about relationships and friendship that includes “promise” and a clear outcome."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "advice",
+        "ar": "النصيحة",
+        "prompt": "Give your opinion on relationships and friendship, using “advice” and a concrete example."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "encounter",
+        "ar": "اللقاء",
+        "prompt": "Compare two approaches to relationships and friendship and use “encounter” in your explanation."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "mutual help",
+        "ar": "المساعدة المتبادلة",
+        "prompt": "Imagine explaining relationships and friendship to a new colleague. Include “mutual help” and a useful example."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "patience",
+        "ar": "الصبر",
+        "prompt": "Talk about a recent change related to relationships and friendship, using “patience”."
+      },
+      {
+        "topic": "العلاقات",
+        "cue": "solidarity",
+        "ar": "التضامن",
+        "prompt": "Describe a future goal connected to relationships and friendship and use “solidarity” in your response."
+      },
+      {
+        "topic": "العمل",
+        "cue": "job application",
+        "ar": "طلب التوظيف",
+        "prompt": "Describe a personal experience related to work and career plans. Use “job application” and explain what you learnt."
+      },
+      {
+        "topic": "العمل",
+        "cue": "interview",
+        "ar": "المقابلة",
+        "prompt": "Give advice to someone dealing with work and career plans, using “interview”."
+      },
+      {
+        "topic": "العمل",
+        "cue": "skill",
+        "ar": "المهارة",
+        "prompt": "Explain an advantage and a drawback of a situation involving “skill” in the context of work and career plans."
+      },
+      {
+        "topic": "العمل",
+        "cue": "training",
+        "ar": "التدريب",
+        "prompt": "Describe a problem involving “training” in work and career plans and suggest a practical solution."
+      },
+      {
+        "topic": "العمل",
+        "cue": "responsibility",
+        "ar": "المسؤولية",
+        "prompt": "Tell a short story about work and career plans that includes “responsibility” and a clear outcome."
+      },
+      {
+        "topic": "العمل",
+        "cue": "task",
+        "ar": "المهمة",
+        "prompt": "Give your opinion on work and career plans, using “task” and a concrete example."
+      },
+      {
+        "topic": "العمل",
+        "cue": "goal",
+        "ar": "الهدف",
+        "prompt": "Compare two approaches to work and career plans and use “goal” in your explanation."
+      },
+      {
+        "topic": "العمل",
+        "cue": "internship",
+        "ar": "التدريب العملي",
+        "prompt": "Imagine explaining work and career plans to a new colleague. Include “internship” and a useful example."
+      },
+      {
+        "topic": "العمل",
+        "cue": "unemployment",
+        "ar": "البطالة",
+        "prompt": "Talk about a recent change related to work and career plans, using “unemployment”."
+      },
+      {
+        "topic": "العمل",
+        "cue": "project",
+        "ar": "المشروع",
+        "prompt": "Describe a future goal connected to work and career plans and use “project” in your response."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "pollution",
+        "ar": "التلوث",
+        "prompt": "Describe a personal experience related to the environment. Use “pollution” and explain what you learnt."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "waste",
+        "ar": "النفاية",
+        "prompt": "Give advice to someone dealing with the environment, using “waste”."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "sorting",
+        "ar": "الفرز",
+        "prompt": "Explain an advantage and a drawback of a situation involving “sorting” in the context of the environment."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "recycling",
+        "ar": "إعادة التدوير",
+        "prompt": "Describe a problem involving “recycling” in the environment and suggest a practical solution."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "energy",
+        "ar": "الطاقة",
+        "prompt": "Tell a short story about the environment that includes “energy” and a clear outcome."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "forest",
+        "ar": "الغابة",
+        "prompt": "Give your opinion on the environment, using “forest” and a concrete example."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "planet",
+        "ar": "الكوكب",
+        "prompt": "Compare two approaches to the environment and use “planet” in your explanation."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "resource",
+        "ar": "المورد",
+        "prompt": "Imagine explaining the environment to a new colleague. Include “resource” and a useful example."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "climate",
+        "ar": "المناخ",
+        "prompt": "Talk about a recent change related to the environment, using “climate”."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "protection",
+        "ar": "الحماية",
+        "prompt": "Describe a future goal connected to the environment and use “protection” in your response."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "app",
+        "ar": "التطبيق",
+        "prompt": "Describe a personal experience related to technology and everyday life. Use “app” and explain what you learnt."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "software",
+        "ar": "البرنامج",
+        "prompt": "Give advice to someone dealing with technology and everyday life, using “software”."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "file",
+        "ar": "الملف",
+        "prompt": "Explain an advantage and a drawback of a situation involving “file” in the context of technology and everyday life."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "screen",
+        "ar": "الشاشة",
+        "prompt": "Describe a problem involving “screen” in technology and everyday life and suggest a practical solution."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "connection",
+        "ar": "الاتصال",
+        "prompt": "Tell a short story about technology and everyday life that includes “connection” and a clear outcome."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "search",
+        "ar": "البحث",
+        "prompt": "Give your opinion on technology and everyday life, using “search” and a concrete example."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "download",
+        "ar": "التنزيل",
+        "prompt": "Compare two approaches to technology and everyday life and use “download” in your explanation."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "update",
+        "ar": "التحديث",
+        "prompt": "Imagine explaining technology and everyday life to a new colleague. Include “update” and a useful example."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "breakdown",
+        "ar": "العطل",
+        "prompt": "Talk about a recent change related to technology and everyday life, using “breakdown”."
+      },
+      {
+        "topic": "التكنولوجيا",
+        "cue": "security",
+        "ar": "الأمان",
+        "prompt": "Describe a future goal connected to technology and everyday life and use “security” in your response."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "neighbourhood",
+        "ar": "الحي",
+        "prompt": "Describe a personal experience related to community life. Use “neighbourhood” and explain what you learnt."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "vicinity",
+        "ar": "الجوار",
+        "prompt": "Give advice to someone dealing with community life, using “vicinity”."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "volunteer",
+        "ar": "المتطوع",
+        "prompt": "Explain an advantage and a drawback of a situation involving “volunteer” in the context of community life."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "association",
+        "ar": "الجمعية",
+        "prompt": "Describe a problem involving “association” in community life and suggest a practical solution."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "equality",
+        "ar": "المساواة",
+        "prompt": "Tell a short story about community life that includes “equality” and a clear outcome."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "freedom",
+        "ar": "الحرية",
+        "prompt": "Give your opinion on community life, using “freedom” and a concrete example."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "diversity",
+        "ar": "التنوع",
+        "prompt": "Compare two approaches to community life and use “diversity” in your explanation."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "tradition",
+        "ar": "التقاليد",
+        "prompt": "Imagine explaining community life to a new colleague. Include “tradition” and a useful example."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "custom",
+        "ar": "العرف",
+        "prompt": "Talk about a recent change related to community life, using “custom”."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "welcome",
+        "ar": "الترحيب",
+        "prompt": "Describe a future goal connected to community life and use “welcome” in your response."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "article",
+        "ar": "المقال",
+        "prompt": "Describe a personal experience related to news and media. Use “article” and explain what you learnt."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "news report",
+        "ar": "التقرير الصحفي",
+        "prompt": "Give advice to someone dealing with news and media, using “news report”."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "newspaper",
+        "ar": "الصحيفة",
+        "prompt": "Explain an advantage and a drawback of a situation involving “newspaper” in the context of news and media."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "advertisement",
+        "ar": "الإعلان",
+        "prompt": "Describe a problem involving “advertisement” in news and media and suggest a practical solution."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "channel",
+        "ar": "القناة",
+        "prompt": "Tell a short story about news and media that includes “channel” and a clear outcome."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "testimony",
+        "ar": "الشهادة",
+        "prompt": "Give your opinion on news and media, using “testimony” and a concrete example."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "source",
+        "ar": "المصدر",
+        "prompt": "Compare two approaches to news and media and use “source” in your explanation."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "information",
+        "ar": "المعلومة",
+        "prompt": "Imagine explaining news and media to a new colleague. Include “information” and a useful example."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "rumour",
+        "ar": "الشائعة",
+        "prompt": "Talk about a recent change related to news and media, using “rumour”."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "headline",
+        "ar": "العنوان الرئيسي",
+        "prompt": "Describe a future goal connected to news and media and use “headline” in your response."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "budget",
+        "ar": "الميزانية",
+        "prompt": "Describe a personal experience related to personal finances. Use “budget” and explain what you learnt."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "expense",
+        "ar": "النفقة",
+        "prompt": "Give advice to someone dealing with personal finances, using “expense”."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "economy",
+        "ar": "الاقتصاد",
+        "prompt": "Explain an advantage and a drawback of a situation involving “economy” in the context of personal finances."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "rent",
+        "ar": "الإيجار",
+        "prompt": "Describe a problem involving “rent” in personal finances and suggest a practical solution."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "savings",
+        "ar": "الادخار",
+        "prompt": "Tell a short story about personal finances that includes “savings” and a clear outcome."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "debt",
+        "ar": "الدين",
+        "prompt": "Give your opinion on personal finances, using “debt” and a concrete example."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "price",
+        "ar": "السعر",
+        "prompt": "Compare two approaches to personal finances and use “price” in your explanation."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "income",
+        "ar": "الدخل",
+        "prompt": "Imagine explaining personal finances to a new colleague. Include “income” and a useful example."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "increase",
+        "ar": "الارتفاع",
+        "prompt": "Talk about a recent change related to personal finances, using “increase”."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "decrease",
+        "ar": "الانخفاض",
+        "prompt": "Describe a future goal connected to personal finances and use “decrease” in your response."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "complaint",
+        "ar": "الشكوى",
+        "prompt": "Describe a personal experience related to solving a problem. Use “complaint” and explain what you learnt."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "solution",
+        "ar": "الحل",
+        "prompt": "Give advice to someone dealing with solving a problem, using “solution”."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "mistake",
+        "ar": "الخطأ",
+        "prompt": "Explain an advantage and a drawback of a situation involving “mistake” in the context of solving a problem."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "misunderstanding",
+        "ar": "سوء الفهم",
+        "prompt": "Describe a problem involving “misunderstanding” in solving a problem and suggest a practical solution."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "choice",
+        "ar": "الاختيار",
+        "prompt": "Tell a short story about solving a problem that includes “choice” and a clear outcome."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "opinion",
+        "ar": "الرأي",
+        "prompt": "Give your opinion on solving a problem, using “opinion” and a concrete example."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "decision",
+        "ar": "القرار",
+        "prompt": "Compare two approaches to solving a problem and use “decision” in your explanation."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "consequence",
+        "ar": "النتيجة",
+        "prompt": "Imagine explaining solving a problem to a new colleague. Include “consequence” and a useful example."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "cause",
+        "ar": "السبب",
+        "prompt": "Talk about a recent change related to solving a problem, using “cause”."
+      },
+      {
+        "topic": "حل المشكلات",
+        "cue": "risk",
+        "ar": "المخاطرة",
+        "prompt": "Describe a future goal connected to solving a problem and use “risk” in your response."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "yet",
+        "ar": "ومع ذلك",
+        "prompt": "Describe a personal experience related to explaining a personal opinion. Use “yet” and explain what you learnt."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "besides",
+        "ar": "فضلاً عن ذلك",
+        "prompt": "Give advice to someone dealing with explaining a personal opinion, using “besides”."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "by contrast",
+        "ar": "في المقابل",
+        "prompt": "Explain an advantage and a drawback of a situation involving “by contrast” in the context of explaining a personal opinion."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "from now on",
+        "ar": "من الآن فصاعداً",
+        "prompt": "Describe a problem involving “from now on” in explaining a personal opinion and suggest a practical solution."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "previously",
+        "ar": "سابقاً",
+        "prompt": "Tell a short story about explaining a personal opinion that includes “previously” and a clear outcome."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "approximately",
+        "ar": "تقريباً",
+        "prompt": "Give your opinion on explaining a personal opinion, using “approximately” and a concrete example."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "more",
+        "ar": "أكثر",
+        "prompt": "Compare two approaches to explaining a personal opinion and use “more” in your explanation."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "rarely",
+        "ar": "نادراً",
+        "prompt": "Imagine explaining explaining a personal opinion to a new colleague. Include “rarely” and a useful example."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "particularly",
+        "ar": "على وجه الخصوص",
+        "prompt": "Talk about a recent change related to explaining a personal opinion, using “particularly”."
+      },
+      {
+        "topic": "التعبير",
+        "cue": "eventually",
+        "ar": "في النهاية",
+        "prompt": "Describe a future goal connected to explaining a personal opinion and use “eventually” in your response."
+      }
+    ]
+  },
+  "B2": {
+    "vocab": [
+      {
+        "es": "argument",
+        "ar": "الحجة"
+      },
+      {
+        "es": "objection",
+        "ar": "الاعتراض"
+      },
+      {
+        "es": "disagreement",
+        "ar": "الخلاف"
+      },
+      {
+        "es": "compromise",
+        "ar": "الحل الوسط"
+      },
+      {
+        "es": "concession",
+        "ar": "التنازل"
+      },
+      {
+        "es": "nuance",
+        "ar": "الدقة في التمييز"
+      },
+      {
+        "es": "evidence",
+        "ar": "الدليل"
+      },
+      {
+        "es": "hypothesis",
+        "ar": "الفرضية"
+      },
+      {
+        "es": "contradiction",
+        "ar": "التناقض"
+      },
+      {
+        "es": "rebuttal",
+        "ar": "الدحض"
+      },
+      {
+        "es": "inequality",
+        "ar": "عدم المساواة"
+      },
+      {
+        "es": "exclusion",
+        "ar": "الإقصاء"
+      },
+      {
+        "es": "insecurity",
+        "ar": "الهشاشة المعيشية"
+      },
+      {
+        "es": "integration",
+        "ar": "الاندماج"
+      },
+      {
+        "es": "discrimination",
+        "ar": "التمييز"
+      },
+      {
+        "es": "citizenship",
+        "ar": "المواطنة"
+      },
+      {
+        "es": "cohesion",
+        "ar": "التماسك"
+      },
+      {
+        "es": "prejudice",
+        "ar": "الحكم المسبق"
+      },
+      {
+        "es": "social mixing",
+        "ar": "التنوع والاختلاط"
+      },
+      {
+        "es": "autonomy",
+        "ar": "الاستقلالية"
+      },
+      {
+        "es": "inflation",
+        "ar": "التضخم"
+      },
+      {
+        "es": "growth",
+        "ar": "النمو"
+      },
+      {
+        "es": "recession",
+        "ar": "الركود"
+      },
+      {
+        "es": "investment",
+        "ar": "الاستثمار"
+      },
+      {
+        "es": "competition",
+        "ar": "المنافسة"
+      },
+      {
+        "es": "profitability",
+        "ar": "الربحية"
+      },
+      {
+        "es": "purchasing power",
+        "ar": "القوة الشرائية"
+      },
+      {
+        "es": "shortage",
+        "ar": "النقص"
+      },
+      {
+        "es": "subsidy",
+        "ar": "الدعم المالي"
+      },
+      {
+        "es": "taxation",
+        "ar": "النظام الضريبي"
+      },
+      {
+        "es": "biodiversity",
+        "ar": "التنوع البيولوجي"
+      },
+      {
+        "es": "drought",
+        "ar": "الجفاف"
+      },
+      {
+        "es": "flood",
+        "ar": "الفيضان"
+      },
+      {
+        "es": "carbon footprint",
+        "ar": "البصمة الكربونية"
+      },
+      {
+        "es": "energy transition",
+        "ar": "التحول الطاقي"
+      },
+      {
+        "es": "deforestation",
+        "ar": "إزالة الغابات"
+      },
+      {
+        "es": "global warming",
+        "ar": "الاحترار"
+      },
+      {
+        "es": "conservation",
+        "ar": "الصون"
+      },
+      {
+        "es": "resource efficiency",
+        "ar": "كفاءة استخدام الموارد"
+      },
+      {
+        "es": "sustainability",
+        "ar": "الاستدامة"
+      },
+      {
+        "es": "pedagogy",
+        "ar": "علم التربية"
+      },
+      {
+        "es": "learning",
+        "ar": "التعلم"
+      },
+      {
+        "es": "assessment",
+        "ar": "التقييم"
+      },
+      {
+        "es": "curriculum",
+        "ar": "المنهج"
+      },
+      {
+        "es": "school dropout",
+        "ar": "التسرب الدراسي"
+      },
+      {
+        "es": "scholarship",
+        "ar": "المنحة"
+      },
+      {
+        "es": "study pathway",
+        "ar": "المسار الدراسي"
+      },
+      {
+        "es": "career guidance",
+        "ar": "التوجيه الدراسي"
+      },
+      {
+        "es": "mentoring",
+        "ar": "المرافقة والدعم"
+      },
+      {
+        "es": "methodology",
+        "ar": "المنهجية"
+      },
+      {
+        "es": "negotiation",
+        "ar": "التفاوض"
+      },
+      {
+        "es": "productivity",
+        "ar": "الإنتاجية"
+      },
+      {
+        "es": "remote work",
+        "ar": "العمل عن بعد"
+      },
+      {
+        "es": "mobility",
+        "ar": "الحركية"
+      },
+      {
+        "es": "promotion",
+        "ar": "الترقية"
+      },
+      {
+        "es": "recruitment",
+        "ar": "التوظيف"
+      },
+      {
+        "es": "dismissal",
+        "ar": "الفصل من العمل"
+      },
+      {
+        "es": "career change",
+        "ar": "تغيير المسار المهني"
+      },
+      {
+        "es": "remuneration",
+        "ar": "الأجر"
+      },
+      {
+        "es": "versatility",
+        "ar": "تعدد المهارات"
+      },
+      {
+        "es": "disinformation",
+        "ar": "التضليل الإعلامي"
+      },
+      {
+        "es": "censorship",
+        "ar": "الرقابة"
+      },
+      {
+        "es": "broadcasting",
+        "ar": "البث"
+      },
+      {
+        "es": "reliability",
+        "ar": "الموثوقية"
+      },
+      {
+        "es": "confidentiality",
+        "ar": "السرية"
+      },
+      {
+        "es": "privacy",
+        "ar": "الخصوصية"
+      },
+      {
+        "es": "surveillance",
+        "ar": "المراقبة"
+      },
+      {
+        "es": "harassment",
+        "ar": "المضايقة"
+      },
+      {
+        "es": "moderation",
+        "ar": "الإشراف على المحتوى"
+      },
+      {
+        "es": "copyright",
+        "ar": "حق المؤلف"
+      },
+      {
+        "es": "prevention",
+        "ar": "الوقاية"
+      },
+      {
+        "es": "screening",
+        "ar": "الكشف المبكر"
+      },
+      {
+        "es": "diagnosis",
+        "ar": "التشخيص"
+      },
+      {
+        "es": "treatment",
+        "ar": "العلاج"
+      },
+      {
+        "es": "recovery",
+        "ar": "الشفاء"
+      },
+      {
+        "es": "dependence",
+        "ar": "الاعتماد أو الإدمان"
+      },
+      {
+        "es": "well-being",
+        "ar": "الرفاه"
+      },
+      {
+        "es": "burnout",
+        "ar": "الإنهاك"
+      },
+      {
+        "es": "consultation",
+        "ar": "الاستشارة"
+      },
+      {
+        "es": "healthcare reimbursement",
+        "ar": "تعويض تكاليف العلاج"
+      },
+      {
+        "es": "legislation",
+        "ar": "التشريع"
+      },
+      {
+        "es": "regulation",
+        "ar": "اللائحة"
+      },
+      {
+        "es": "obligation",
+        "ar": "الالتزام"
+      },
+      {
+        "es": "permission",
+        "ar": "الإذن"
+      },
+      {
+        "es": "penalty",
+        "ar": "العقوبة"
+      },
+      {
+        "es": "appeal",
+        "ar": "الطعن"
+      },
+      {
+        "es": "legal dispute",
+        "ar": "النزاع القانوني"
+      },
+      {
+        "es": "civil liability",
+        "ar": "المسؤولية المدنية"
+      },
+      {
+        "es": "criminal complaint",
+        "ar": "الشكوى الجنائية"
+      },
+      {
+        "es": "ownership",
+        "ar": "الملكية"
+      },
+      {
+        "es": "despite",
+        "ar": "على الرغم من"
+      },
+      {
+        "es": "provided that",
+        "ar": "بشرط أن"
+      },
+      {
+        "es": "insofar as",
+        "ar": "بقدر ما"
+      },
+      {
+        "es": "in this instance",
+        "ar": "في الحالة المعنية"
+      },
+      {
+        "es": "consequently",
+        "ar": "وبالتالي"
+      },
+      {
+        "es": "in this regard",
+        "ar": "في هذا الصدد"
+      },
+      {
+        "es": "in the absence of",
+        "ar": "في غياب"
+      },
+      {
+        "es": "with a view to",
+        "ar": "بهدف"
+      },
+      {
+        "es": "even at the cost of",
+        "ar": "حتى لو تطلب الأمر"
+      },
+      {
+        "es": "for lack of",
+        "ar": "بسبب عدم توفر"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "النقاش",
+        "cue": "argument",
+        "ar": "الحجة",
+        "prompt": "Develop an argument in a debate using “argument” and address a plausible counterargument."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "objection",
+        "ar": "الاعتراض",
+        "prompt": "Propose a solution in a debate involving “objection”; explain its costs and benefits."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "disagreement",
+        "ar": "الخلاف",
+        "prompt": "Compare two contrasting perspectives in a debate, using “disagreement” to clarify your reasoning."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "compromise",
+        "ar": "الحل الوسط",
+        "prompt": "Role-play a disagreement in a debate in which “compromise” is relevant; seek a compromise."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "concession",
+        "ar": "التنازل",
+        "prompt": "Give a two-minute presentation in a debate incorporating “concession” and an example."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "nuance",
+        "ar": "الدقة في التمييز",
+        "prompt": "Evaluate a hypothetical policy in a debate involving “nuance”; identify an unintended consequence."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "evidence",
+        "ar": "الدليل",
+        "prompt": "Challenge an assumption in a debate, making appropriate use of “evidence”."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "hypothesis",
+        "ar": "الفرضية",
+        "prompt": "Explain how “hypothesis” might affect different stakeholders in a debate."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "contradiction",
+        "ar": "التناقض",
+        "prompt": "Make a recommendation in a debate using “contradiction” and justify your priorities."
+      },
+      {
+        "topic": "النقاش",
+        "cue": "rebuttal",
+        "ar": "الدحض",
+        "prompt": "Respond diplomatically to a criticism in a debate, using “rebuttal” where appropriate."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "inequality",
+        "ar": "عدم المساواة",
+        "prompt": "Develop an argument in social inclusion using “inequality” and address a plausible counterargument."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "exclusion",
+        "ar": "الإقصاء",
+        "prompt": "Propose a solution in social inclusion involving “exclusion”; explain its costs and benefits."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "insecurity",
+        "ar": "الهشاشة المعيشية",
+        "prompt": "Compare two contrasting perspectives in social inclusion, using “insecurity” to clarify your reasoning."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "integration",
+        "ar": "الاندماج",
+        "prompt": "Role-play a disagreement in social inclusion in which “integration” is relevant; seek a compromise."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "discrimination",
+        "ar": "التمييز",
+        "prompt": "Give a two-minute presentation in social inclusion incorporating “discrimination” and an example."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "citizenship",
+        "ar": "المواطنة",
+        "prompt": "Evaluate a hypothetical policy in social inclusion involving “citizenship”; identify an unintended consequence."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "cohesion",
+        "ar": "التماسك",
+        "prompt": "Challenge an assumption in social inclusion, making appropriate use of “cohesion”."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "prejudice",
+        "ar": "الحكم المسبق",
+        "prompt": "Explain how “prejudice” might affect different stakeholders in social inclusion."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "social mixing",
+        "ar": "التنوع والاختلاط",
+        "prompt": "Make a recommendation in social inclusion using “social mixing” and justify your priorities."
+      },
+      {
+        "topic": "المجتمع",
+        "cue": "autonomy",
+        "ar": "الاستقلالية",
+        "prompt": "Respond diplomatically to a criticism in social inclusion, using “autonomy” where appropriate."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "inflation",
+        "ar": "التضخم",
+        "prompt": "Develop an argument in the economy using “inflation” and address a plausible counterargument."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "growth",
+        "ar": "النمو",
+        "prompt": "Propose a solution in the economy involving “growth”; explain its costs and benefits."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "recession",
+        "ar": "الركود",
+        "prompt": "Compare two contrasting perspectives in the economy, using “recession” to clarify your reasoning."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "investment",
+        "ar": "الاستثمار",
+        "prompt": "Role-play a disagreement in the economy in which “investment” is relevant; seek a compromise."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "competition",
+        "ar": "المنافسة",
+        "prompt": "Give a two-minute presentation in the economy incorporating “competition” and an example."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "profitability",
+        "ar": "الربحية",
+        "prompt": "Evaluate a hypothetical policy in the economy involving “profitability”; identify an unintended consequence."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "purchasing power",
+        "ar": "القوة الشرائية",
+        "prompt": "Challenge an assumption in the economy, making appropriate use of “purchasing power”."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "shortage",
+        "ar": "النقص",
+        "prompt": "Explain how “shortage” might affect different stakeholders in the economy."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "subsidy",
+        "ar": "الدعم المالي",
+        "prompt": "Make a recommendation in the economy using “subsidy” and justify your priorities."
+      },
+      {
+        "topic": "الاقتصاد",
+        "cue": "taxation",
+        "ar": "النظام الضريبي",
+        "prompt": "Respond diplomatically to a criticism in the economy, using “taxation” where appropriate."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "biodiversity",
+        "ar": "التنوع البيولوجي",
+        "prompt": "Develop an argument in climate policy using “biodiversity” and address a plausible counterargument."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "drought",
+        "ar": "الجفاف",
+        "prompt": "Propose a solution in climate policy involving “drought”; explain its costs and benefits."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "flood",
+        "ar": "الفيضان",
+        "prompt": "Compare two contrasting perspectives in climate policy, using “flood” to clarify your reasoning."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "carbon footprint",
+        "ar": "البصمة الكربونية",
+        "prompt": "Role-play a disagreement in climate policy in which “carbon footprint” is relevant; seek a compromise."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "energy transition",
+        "ar": "التحول الطاقي",
+        "prompt": "Give a two-minute presentation in climate policy incorporating “energy transition” and an example."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "deforestation",
+        "ar": "إزالة الغابات",
+        "prompt": "Evaluate a hypothetical policy in climate policy involving “deforestation”; identify an unintended consequence."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "global warming",
+        "ar": "الاحترار",
+        "prompt": "Challenge an assumption in climate policy, making appropriate use of “global warming”."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "conservation",
+        "ar": "الصون",
+        "prompt": "Explain how “conservation” might affect different stakeholders in climate policy."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "resource efficiency",
+        "ar": "كفاءة استخدام الموارد",
+        "prompt": "Make a recommendation in climate policy using “resource efficiency” and justify your priorities."
+      },
+      {
+        "topic": "البيئة",
+        "cue": "sustainability",
+        "ar": "الاستدامة",
+        "prompt": "Respond diplomatically to a criticism in climate policy, using “sustainability” where appropriate."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "pedagogy",
+        "ar": "علم التربية",
+        "prompt": "Develop an argument in education using “pedagogy” and address a plausible counterargument."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "learning",
+        "ar": "التعلم",
+        "prompt": "Propose a solution in education involving “learning”; explain its costs and benefits."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "assessment",
+        "ar": "التقييم",
+        "prompt": "Compare two contrasting perspectives in education, using “assessment” to clarify your reasoning."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "curriculum",
+        "ar": "المنهج",
+        "prompt": "Role-play a disagreement in education in which “curriculum” is relevant; seek a compromise."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "school dropout",
+        "ar": "التسرب الدراسي",
+        "prompt": "Give a two-minute presentation in education incorporating “school dropout” and an example."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "scholarship",
+        "ar": "المنحة",
+        "prompt": "Evaluate a hypothetical policy in education involving “scholarship”; identify an unintended consequence."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "study pathway",
+        "ar": "المسار الدراسي",
+        "prompt": "Challenge an assumption in education, making appropriate use of “study pathway”."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "career guidance",
+        "ar": "التوجيه الدراسي",
+        "prompt": "Explain how “career guidance” might affect different stakeholders in education."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "mentoring",
+        "ar": "المرافقة والدعم",
+        "prompt": "Make a recommendation in education using “mentoring” and justify your priorities."
+      },
+      {
+        "topic": "التعليم",
+        "cue": "methodology",
+        "ar": "المنهجية",
+        "prompt": "Respond diplomatically to a criticism in education, using “methodology” where appropriate."
+      },
+      {
+        "topic": "العمل",
+        "cue": "negotiation",
+        "ar": "التفاوض",
+        "prompt": "Develop an argument in the workplace using “negotiation” and address a plausible counterargument."
+      },
+      {
+        "topic": "العمل",
+        "cue": "productivity",
+        "ar": "الإنتاجية",
+        "prompt": "Propose a solution in the workplace involving “productivity”; explain its costs and benefits."
+      },
+      {
+        "topic": "العمل",
+        "cue": "remote work",
+        "ar": "العمل عن بعد",
+        "prompt": "Compare two contrasting perspectives in the workplace, using “remote work” to clarify your reasoning."
+      },
+      {
+        "topic": "العمل",
+        "cue": "mobility",
+        "ar": "الحركية",
+        "prompt": "Role-play a disagreement in the workplace in which “mobility” is relevant; seek a compromise."
+      },
+      {
+        "topic": "العمل",
+        "cue": "promotion",
+        "ar": "الترقية",
+        "prompt": "Give a two-minute presentation in the workplace incorporating “promotion” and an example."
+      },
+      {
+        "topic": "العمل",
+        "cue": "recruitment",
+        "ar": "التوظيف",
+        "prompt": "Evaluate a hypothetical policy in the workplace involving “recruitment”; identify an unintended consequence."
+      },
+      {
+        "topic": "العمل",
+        "cue": "dismissal",
+        "ar": "الفصل من العمل",
+        "prompt": "Challenge an assumption in the workplace, making appropriate use of “dismissal”."
+      },
+      {
+        "topic": "العمل",
+        "cue": "career change",
+        "ar": "تغيير المسار المهني",
+        "prompt": "Explain how “career change” might affect different stakeholders in the workplace."
+      },
+      {
+        "topic": "العمل",
+        "cue": "remuneration",
+        "ar": "الأجر",
+        "prompt": "Make a recommendation in the workplace using “remuneration” and justify your priorities."
+      },
+      {
+        "topic": "العمل",
+        "cue": "versatility",
+        "ar": "تعدد المهارات",
+        "prompt": "Respond diplomatically to a criticism in the workplace, using “versatility” where appropriate."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "disinformation",
+        "ar": "التضليل الإعلامي",
+        "prompt": "Develop an argument in digital media using “disinformation” and address a plausible counterargument."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "censorship",
+        "ar": "الرقابة",
+        "prompt": "Propose a solution in digital media involving “censorship”; explain its costs and benefits."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "broadcasting",
+        "ar": "البث",
+        "prompt": "Compare two contrasting perspectives in digital media, using “broadcasting” to clarify your reasoning."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "reliability",
+        "ar": "الموثوقية",
+        "prompt": "Role-play a disagreement in digital media in which “reliability” is relevant; seek a compromise."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "confidentiality",
+        "ar": "السرية",
+        "prompt": "Give a two-minute presentation in digital media incorporating “confidentiality” and an example."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "privacy",
+        "ar": "الخصوصية",
+        "prompt": "Evaluate a hypothetical policy in digital media involving “privacy”; identify an unintended consequence."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "surveillance",
+        "ar": "المراقبة",
+        "prompt": "Challenge an assumption in digital media, making appropriate use of “surveillance”."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "harassment",
+        "ar": "المضايقة",
+        "prompt": "Explain how “harassment” might affect different stakeholders in digital media."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "moderation",
+        "ar": "الإشراف على المحتوى",
+        "prompt": "Make a recommendation in digital media using “moderation” and justify your priorities."
+      },
+      {
+        "topic": "الإعلام",
+        "cue": "copyright",
+        "ar": "حق المؤلف",
+        "prompt": "Respond diplomatically to a criticism in digital media, using “copyright” where appropriate."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "prevention",
+        "ar": "الوقاية",
+        "prompt": "Develop an argument in public health using “prevention” and address a plausible counterargument."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "screening",
+        "ar": "الكشف المبكر",
+        "prompt": "Propose a solution in public health involving “screening”; explain its costs and benefits."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "diagnosis",
+        "ar": "التشخيص",
+        "prompt": "Compare two contrasting perspectives in public health, using “diagnosis” to clarify your reasoning."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "treatment",
+        "ar": "العلاج",
+        "prompt": "Role-play a disagreement in public health in which “treatment” is relevant; seek a compromise."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "recovery",
+        "ar": "الشفاء",
+        "prompt": "Give a two-minute presentation in public health incorporating “recovery” and an example."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "dependence",
+        "ar": "الاعتماد أو الإدمان",
+        "prompt": "Evaluate a hypothetical policy in public health involving “dependence”; identify an unintended consequence."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "well-being",
+        "ar": "الرفاه",
+        "prompt": "Challenge an assumption in public health, making appropriate use of “well-being”."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "burnout",
+        "ar": "الإنهاك",
+        "prompt": "Explain how “burnout” might affect different stakeholders in public health."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "consultation",
+        "ar": "الاستشارة",
+        "prompt": "Make a recommendation in public health using “consultation” and justify your priorities."
+      },
+      {
+        "topic": "الصحة",
+        "cue": "healthcare reimbursement",
+        "ar": "تعويض تكاليف العلاج",
+        "prompt": "Respond diplomatically to a criticism in public health, using “healthcare reimbursement” where appropriate."
+      },
+      {
+        "topic": "القانون",
+        "cue": "legislation",
+        "ar": "التشريع",
+        "prompt": "Develop an argument in rights and responsibilities using “legislation” and address a plausible counterargument."
+      },
+      {
+        "topic": "القانون",
+        "cue": "regulation",
+        "ar": "اللائحة",
+        "prompt": "Propose a solution in rights and responsibilities involving “regulation”; explain its costs and benefits."
+      },
+      {
+        "topic": "القانون",
+        "cue": "obligation",
+        "ar": "الالتزام",
+        "prompt": "Compare two contrasting perspectives in rights and responsibilities, using “obligation” to clarify your reasoning."
+      },
+      {
+        "topic": "القانون",
+        "cue": "permission",
+        "ar": "الإذن",
+        "prompt": "Role-play a disagreement in rights and responsibilities in which “permission” is relevant; seek a compromise."
+      },
+      {
+        "topic": "القانون",
+        "cue": "penalty",
+        "ar": "العقوبة",
+        "prompt": "Give a two-minute presentation in rights and responsibilities incorporating “penalty” and an example."
+      },
+      {
+        "topic": "القانون",
+        "cue": "appeal",
+        "ar": "الطعن",
+        "prompt": "Evaluate a hypothetical policy in rights and responsibilities involving “appeal”; identify an unintended consequence."
+      },
+      {
+        "topic": "القانون",
+        "cue": "legal dispute",
+        "ar": "النزاع القانوني",
+        "prompt": "Challenge an assumption in rights and responsibilities, making appropriate use of “legal dispute”."
+      },
+      {
+        "topic": "القانون",
+        "cue": "civil liability",
+        "ar": "المسؤولية المدنية",
+        "prompt": "Explain how “civil liability” might affect different stakeholders in rights and responsibilities."
+      },
+      {
+        "topic": "القانون",
+        "cue": "criminal complaint",
+        "ar": "الشكوى الجنائية",
+        "prompt": "Make a recommendation in rights and responsibilities using “criminal complaint” and justify your priorities."
+      },
+      {
+        "topic": "القانون",
+        "cue": "ownership",
+        "ar": "الملكية",
+        "prompt": "Respond diplomatically to a criticism in rights and responsibilities, using “ownership” where appropriate."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "despite",
+        "ar": "على الرغم من",
+        "prompt": "Develop an argument in a formal discussion using “despite” and address a plausible counterargument."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "provided that",
+        "ar": "بشرط أن",
+        "prompt": "Propose a solution in a formal discussion involving “provided that”; explain its costs and benefits."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "insofar as",
+        "ar": "بقدر ما",
+        "prompt": "Compare two contrasting perspectives in a formal discussion, using “insofar as” to clarify your reasoning."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "in this instance",
+        "ar": "في الحالة المعنية",
+        "prompt": "Role-play a disagreement in a formal discussion in which “in this instance” is relevant; seek a compromise."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "consequently",
+        "ar": "وبالتالي",
+        "prompt": "Give a two-minute presentation in a formal discussion incorporating “consequently” and an example."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "in this regard",
+        "ar": "في هذا الصدد",
+        "prompt": "Evaluate a hypothetical policy in a formal discussion involving “in this regard”; identify an unintended consequence."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "in the absence of",
+        "ar": "في غياب",
+        "prompt": "Challenge an assumption in a formal discussion, making appropriate use of “in the absence of”."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "with a view to",
+        "ar": "بهدف",
+        "prompt": "Explain how “with a view to” might affect different stakeholders in a formal discussion."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "even at the cost of",
+        "ar": "حتى لو تطلب الأمر",
+        "prompt": "Make a recommendation in a formal discussion using “even at the cost of” and justify your priorities."
+      },
+      {
+        "topic": "الروابط",
+        "cue": "for lack of",
+        "ar": "بسبب عدم توفر",
+        "prompt": "Respond diplomatically to a criticism in a formal discussion, using “for lack of” where appropriate."
+      }
+    ]
+  },
+  "C1": {
+    "vocab": [
+      {
+        "es": "research question",
+        "ar": "الإشكالية"
+      },
+      {
+        "es": "theoretical framework",
+        "ar": "الإطار النظري"
+      },
+      {
+        "es": "corpus",
+        "ar": "مجموعة النصوص البحثية"
+      },
+      {
+        "es": "validity",
+        "ar": "الصلاحية"
+      },
+      {
+        "es": "reproducibility",
+        "ar": "قابلية إعادة الإنتاج"
+      },
+      {
+        "es": "bias",
+        "ar": "التحيز"
+      },
+      {
+        "es": "sample",
+        "ar": "العينة"
+      },
+      {
+        "es": "correlation",
+        "ar": "الارتباط"
+      },
+      {
+        "es": "causation",
+        "ar": "العلاقة السببية"
+      },
+      {
+        "es": "scope",
+        "ar": "نطاق الأثر"
+      },
+      {
+        "es": "governance",
+        "ar": "الحوكمة"
+      },
+      {
+        "es": "transparency",
+        "ar": "الشفافية"
+      },
+      {
+        "es": "accountability",
+        "ar": "المساءلة"
+      },
+      {
+        "es": "stakeholder consultation",
+        "ar": "التشاور"
+      },
+      {
+        "es": "mandate",
+        "ar": "التفويض"
+      },
+      {
+        "es": "subsidiarity",
+        "ar": "مبدأ إسناد القرار للمستوى الأقرب"
+      },
+      {
+        "es": "oversight",
+        "ar": "التنظيم"
+      },
+      {
+        "es": "decentralisation",
+        "ar": "اللامركزية"
+      },
+      {
+        "es": "legitimacy",
+        "ar": "الشرعية"
+      },
+      {
+        "es": "countervailing power",
+        "ar": "السلطة المضادة"
+      },
+      {
+        "es": "reconsideration",
+        "ar": "إعادة النظر"
+      },
+      {
+        "es": "presupposition",
+        "ar": "الافتراض الضمني"
+      },
+      {
+        "es": "inference",
+        "ar": "الاستدلال"
+      },
+      {
+        "es": "plausibility",
+        "ar": "المعقولية"
+      },
+      {
+        "es": "coherence",
+        "ar": "الاتساق"
+      },
+      {
+        "es": "relevance",
+        "ar": "الملاءمة"
+      },
+      {
+        "es": "divergence",
+        "ar": "التباين"
+      },
+      {
+        "es": "ambivalence",
+        "ar": "ازدواج الموقف"
+      },
+      {
+        "es": "reciprocity",
+        "ar": "التبادلية"
+      },
+      {
+        "es": "repercussion",
+        "ar": "التداعي"
+      },
+      {
+        "es": "redistribution",
+        "ar": "إعادة التوزيع"
+      },
+      {
+        "es": "marginalisation",
+        "ar": "التهميش"
+      },
+      {
+        "es": "stigmatisation",
+        "ar": "الوصم"
+      },
+      {
+        "es": "gentrification",
+        "ar": "إحلال الفئات الميسورة في الأحياء"
+      },
+      {
+        "es": "segregation",
+        "ar": "الفصل الاجتماعي"
+      },
+      {
+        "es": "emancipation",
+        "ar": "التحرر"
+      },
+      {
+        "es": "social divide",
+        "ar": "الانقسام الاجتماعي"
+      },
+      {
+        "es": "vulnerability",
+        "ar": "قابلية التأثر"
+      },
+      {
+        "es": "accessibility",
+        "ar": "إمكانية الوصول"
+      },
+      {
+        "es": "representativeness",
+        "ar": "التمثيل الملائم"
+      },
+      {
+        "es": "strategy",
+        "ar": "الاستراتيجية"
+      },
+      {
+        "es": "steering",
+        "ar": "إدارة التوجيه"
+      },
+      {
+        "es": "resource pooling",
+        "ar": "تشارك الموارد"
+      },
+      {
+        "es": "arbitration",
+        "ar": "المفاضلة أو التحكيم"
+      },
+      {
+        "es": "leverage",
+        "ar": "وسيلة التأثير"
+      },
+      {
+        "es": "roadmap",
+        "ar": "خارطة الطريق"
+      },
+      {
+        "es": "long-term viability",
+        "ar": "استمرارية البقاء"
+      },
+      {
+        "es": "optimisation",
+        "ar": "التحسين الأمثل"
+      },
+      {
+        "es": "compliance",
+        "ar": "الامتثال"
+      },
+      {
+        "es": "due diligence",
+        "ar": "العناية الواجبة"
+      },
+      {
+        "es": "modelling",
+        "ar": "النمذجة"
+      },
+      {
+        "es": "simulation",
+        "ar": "المحاكاة"
+      },
+      {
+        "es": "uncertainty",
+        "ar": "عدم اليقين"
+      },
+      {
+        "es": "robustness",
+        "ar": "المتانة"
+      },
+      {
+        "es": "extrapolation",
+        "ar": "الاستقراء خارج النطاق"
+      },
+      {
+        "es": "variability",
+        "ar": "التباين المتغير"
+      },
+      {
+        "es": "resilience",
+        "ar": "القدرة على التعافي"
+      },
+      {
+        "es": "threshold",
+        "ar": "العتبة"
+      },
+      {
+        "es": "feedback",
+        "ar": "التغذية الراجعة"
+      },
+      {
+        "es": "mechanism",
+        "ar": "الآلية"
+      },
+      {
+        "es": "heritage",
+        "ar": "التراث"
+      },
+      {
+        "es": "knowledge transfer",
+        "ar": "نقل المعرفة"
+      },
+      {
+        "es": "appropriation",
+        "ar": "التملك أو التبني"
+      },
+      {
+        "es": "hybridisation",
+        "ar": "التهجين"
+      },
+      {
+        "es": "staging",
+        "ar": "الإخراج المسرحي"
+      },
+      {
+        "es": "critical reception",
+        "ar": "التلقي النقدي"
+      },
+      {
+        "es": "representation",
+        "ar": "التمثيل"
+      },
+      {
+        "es": "collective memory",
+        "ar": "الذاكرة الجماعية"
+      },
+      {
+        "es": "otherness",
+        "ar": "الغيرية"
+      },
+      {
+        "es": "contextualisation",
+        "ar": "وضع الشيء في سياقه"
+      },
+      {
+        "es": "mediation",
+        "ar": "الوساطة"
+      },
+      {
+        "es": "consensus",
+        "ar": "التوافق"
+      },
+      {
+        "es": "sovereignty",
+        "ar": "السيادة"
+      },
+      {
+        "es": "ratification",
+        "ar": "التصديق"
+      },
+      {
+        "es": "cooperation",
+        "ar": "التعاون"
+      },
+      {
+        "es": "diplomatic reciprocity",
+        "ar": "المعاملة الدبلوماسية بالمثل"
+      },
+      {
+        "es": "de-escalation",
+        "ar": "خفض التصعيد"
+      },
+      {
+        "es": "deterrence",
+        "ar": "الردع"
+      },
+      {
+        "es": "multilateralism",
+        "ar": "تعددية الأطراف"
+      },
+      {
+        "es": "rapprochement",
+        "ar": "التقارب"
+      },
+      {
+        "es": "consent",
+        "ar": "الموافقة"
+      },
+      {
+        "es": "professional ethics",
+        "ar": "أخلاقيات المهنة"
+      },
+      {
+        "es": "case law",
+        "ar": "الاجتهاد القضائي"
+      },
+      {
+        "es": "proportionality",
+        "ar": "التناسب"
+      },
+      {
+        "es": "impartiality",
+        "ar": "الحياد"
+      },
+      {
+        "es": "integrity",
+        "ar": "النزاهة"
+      },
+      {
+        "es": "presumption",
+        "ar": "القرينة"
+      },
+      {
+        "es": "equity",
+        "ar": "الإنصاف"
+      },
+      {
+        "es": "traceability",
+        "ar": "قابلية التتبع"
+      },
+      {
+        "es": "redress",
+        "ar": "جبر الضرر"
+      },
+      {
+        "es": "nevertheless",
+        "ar": "ومع ذلك يبقى أن"
+      },
+      {
+        "es": "it must be acknowledged that",
+        "ar": "لا بد من الإقرار بأن"
+      },
+      {
+        "es": "it is advisable to",
+        "ar": "ينبغي أن"
+      },
+      {
+        "es": "all the more so",
+        "ar": "من باب أولى"
+      },
+      {
+        "es": "moreover",
+        "ar": "إضافة إلى ذلك"
+      },
+      {
+        "es": "where applicable",
+        "ar": "عند الاقتضاء"
+      },
+      {
+        "es": "in light of",
+        "ar": "على ضوء"
+      },
+      {
+        "es": "upstream",
+        "ar": "في مرحلة سابقة"
+      },
+      {
+        "es": "downstream",
+        "ar": "في مرحلة لاحقة"
+      },
+      {
+        "es": "subject to",
+        "ar": "رهناً بـ"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "البحث",
+        "cue": "research question",
+        "ar": "الإشكالية",
+        "prompt": "Present a nuanced position in a research presentation using “research question”; qualify your conclusion."
+      },
+      {
+        "topic": "البحث",
+        "cue": "theoretical framework",
+        "ar": "الإطار النظري",
+        "prompt": "Address a sceptical audience in a research presentation and use “theoretical framework” to make a precise distinction."
+      },
+      {
+        "topic": "البحث",
+        "cue": "corpus",
+        "ar": "مجموعة النصوص البحثية",
+        "prompt": "Evaluate competing explanations in a research presentation, incorporating “corpus” and a limitation."
+      },
+      {
+        "topic": "البحث",
+        "cue": "validity",
+        "ar": "الصلاحية",
+        "prompt": "Offer a policy recommendation in a research presentation, using “validity” and weighing a trade-off."
+      },
+      {
+        "topic": "البحث",
+        "cue": "reproducibility",
+        "ar": "قابلية إعادة الإنتاج",
+        "prompt": "Summarise a hypothetical dispute in a research presentation, employing “reproducibility” without overstating the evidence."
+      },
+      {
+        "topic": "البحث",
+        "cue": "bias",
+        "ar": "التحيز",
+        "prompt": "Explain the implications of “bias” for a complex issue in a research presentation; anticipate a challenge."
+      },
+      {
+        "topic": "البحث",
+        "cue": "sample",
+        "ar": "العينة",
+        "prompt": "Reframe an ambiguous claim in a research presentation using “sample” to improve precision."
+      },
+      {
+        "topic": "البحث",
+        "cue": "correlation",
+        "ar": "الارتباط",
+        "prompt": "Deliver a short formal briefing in a research presentation with “correlation” and a carefully justified conclusion."
+      },
+      {
+        "topic": "البحث",
+        "cue": "causation",
+        "ar": "العلاقة السببية",
+        "prompt": "Contrast a short-term and a long-term perspective in a research presentation, incorporating “causation”."
+      },
+      {
+        "topic": "البحث",
+        "cue": "scope",
+        "ar": "نطاق الأثر",
+        "prompt": "Respond to a critical question in a research presentation using “scope” and acknowledging uncertainty."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "governance",
+        "ar": "الحوكمة",
+        "prompt": "Present a nuanced position in public governance using “governance”; qualify your conclusion."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "transparency",
+        "ar": "الشفافية",
+        "prompt": "Address a sceptical audience in public governance and use “transparency” to make a precise distinction."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "accountability",
+        "ar": "المساءلة",
+        "prompt": "Evaluate competing explanations in public governance, incorporating “accountability” and a limitation."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "stakeholder consultation",
+        "ar": "التشاور",
+        "prompt": "Offer a policy recommendation in public governance, using “stakeholder consultation” and weighing a trade-off."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "mandate",
+        "ar": "التفويض",
+        "prompt": "Summarise a hypothetical dispute in public governance, employing “mandate” without overstating the evidence."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "subsidiarity",
+        "ar": "مبدأ إسناد القرار للمستوى الأقرب",
+        "prompt": "Explain the implications of “subsidiarity” for a complex issue in public governance; anticipate a challenge."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "oversight",
+        "ar": "التنظيم",
+        "prompt": "Reframe an ambiguous claim in public governance using “oversight” to improve precision."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "decentralisation",
+        "ar": "اللامركزية",
+        "prompt": "Deliver a short formal briefing in public governance with “decentralisation” and a carefully justified conclusion."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "legitimacy",
+        "ar": "الشرعية",
+        "prompt": "Contrast a short-term and a long-term perspective in public governance, incorporating “legitimacy”."
+      },
+      {
+        "topic": "الحوكمة",
+        "cue": "countervailing power",
+        "ar": "السلطة المضادة",
+        "prompt": "Respond to a critical question in public governance using “countervailing power” and acknowledging uncertainty."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "reconsideration",
+        "ar": "إعادة النظر",
+        "prompt": "Present a nuanced position in critical reasoning using “reconsideration”; qualify your conclusion."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "presupposition",
+        "ar": "الافتراض الضمني",
+        "prompt": "Address a sceptical audience in critical reasoning and use “presupposition” to make a precise distinction."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "inference",
+        "ar": "الاستدلال",
+        "prompt": "Evaluate competing explanations in critical reasoning, incorporating “inference” and a limitation."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "plausibility",
+        "ar": "المعقولية",
+        "prompt": "Offer a policy recommendation in critical reasoning, using “plausibility” and weighing a trade-off."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "coherence",
+        "ar": "الاتساق",
+        "prompt": "Summarise a hypothetical dispute in critical reasoning, employing “coherence” without overstating the evidence."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "relevance",
+        "ar": "الملاءمة",
+        "prompt": "Explain the implications of “relevance” for a complex issue in critical reasoning; anticipate a challenge."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "divergence",
+        "ar": "التباين",
+        "prompt": "Reframe an ambiguous claim in critical reasoning using “divergence” to improve precision."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "ambivalence",
+        "ar": "ازدواج الموقف",
+        "prompt": "Deliver a short formal briefing in critical reasoning with “ambivalence” and a carefully justified conclusion."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "reciprocity",
+        "ar": "التبادلية",
+        "prompt": "Contrast a short-term and a long-term perspective in critical reasoning, incorporating “reciprocity”."
+      },
+      {
+        "topic": "التحليل",
+        "cue": "repercussion",
+        "ar": "التداعي",
+        "prompt": "Respond to a critical question in critical reasoning using “repercussion” and acknowledging uncertainty."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "redistribution",
+        "ar": "إعادة التوزيع",
+        "prompt": "Present a nuanced position in social policy using “redistribution”; qualify your conclusion."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "marginalisation",
+        "ar": "التهميش",
+        "prompt": "Address a sceptical audience in social policy and use “marginalisation” to make a precise distinction."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "stigmatisation",
+        "ar": "الوصم",
+        "prompt": "Evaluate competing explanations in social policy, incorporating “stigmatisation” and a limitation."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "gentrification",
+        "ar": "إحلال الفئات الميسورة في الأحياء",
+        "prompt": "Offer a policy recommendation in social policy, using “gentrification” and weighing a trade-off."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "segregation",
+        "ar": "الفصل الاجتماعي",
+        "prompt": "Summarise a hypothetical dispute in social policy, employing “segregation” without overstating the evidence."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "emancipation",
+        "ar": "التحرر",
+        "prompt": "Explain the implications of “emancipation” for a complex issue in social policy; anticipate a challenge."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "social divide",
+        "ar": "الانقسام الاجتماعي",
+        "prompt": "Reframe an ambiguous claim in social policy using “social divide” to improve precision."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "vulnerability",
+        "ar": "قابلية التأثر",
+        "prompt": "Deliver a short formal briefing in social policy with “vulnerability” and a carefully justified conclusion."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "accessibility",
+        "ar": "إمكانية الوصول",
+        "prompt": "Contrast a short-term and a long-term perspective in social policy, incorporating “accessibility”."
+      },
+      {
+        "topic": "السياسة الاجتماعية",
+        "cue": "representativeness",
+        "ar": "التمثيل الملائم",
+        "prompt": "Respond to a critical question in social policy using “representativeness” and acknowledging uncertainty."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "strategy",
+        "ar": "الاستراتيجية",
+        "prompt": "Present a nuanced position in organisational strategy using “strategy”; qualify your conclusion."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "steering",
+        "ar": "إدارة التوجيه",
+        "prompt": "Address a sceptical audience in organisational strategy and use “steering” to make a precise distinction."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "resource pooling",
+        "ar": "تشارك الموارد",
+        "prompt": "Evaluate competing explanations in organisational strategy, incorporating “resource pooling” and a limitation."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "arbitration",
+        "ar": "المفاضلة أو التحكيم",
+        "prompt": "Offer a policy recommendation in organisational strategy, using “arbitration” and weighing a trade-off."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "leverage",
+        "ar": "وسيلة التأثير",
+        "prompt": "Summarise a hypothetical dispute in organisational strategy, employing “leverage” without overstating the evidence."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "roadmap",
+        "ar": "خارطة الطريق",
+        "prompt": "Explain the implications of “roadmap” for a complex issue in organisational strategy; anticipate a challenge."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "long-term viability",
+        "ar": "استمرارية البقاء",
+        "prompt": "Reframe an ambiguous claim in organisational strategy using “long-term viability” to improve precision."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "optimisation",
+        "ar": "التحسين الأمثل",
+        "prompt": "Deliver a short formal briefing in organisational strategy with “optimisation” and a carefully justified conclusion."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "compliance",
+        "ar": "الامتثال",
+        "prompt": "Contrast a short-term and a long-term perspective in organisational strategy, incorporating “compliance”."
+      },
+      {
+        "topic": "الإدارة",
+        "cue": "due diligence",
+        "ar": "العناية الواجبة",
+        "prompt": "Respond to a critical question in organisational strategy using “due diligence” and acknowledging uncertainty."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "modelling",
+        "ar": "النمذجة",
+        "prompt": "Present a nuanced position in scientific analysis using “modelling”; qualify your conclusion."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "simulation",
+        "ar": "المحاكاة",
+        "prompt": "Address a sceptical audience in scientific analysis and use “simulation” to make a precise distinction."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "uncertainty",
+        "ar": "عدم اليقين",
+        "prompt": "Evaluate competing explanations in scientific analysis, incorporating “uncertainty” and a limitation."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "robustness",
+        "ar": "المتانة",
+        "prompt": "Offer a policy recommendation in scientific analysis, using “robustness” and weighing a trade-off."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "extrapolation",
+        "ar": "الاستقراء خارج النطاق",
+        "prompt": "Summarise a hypothetical dispute in scientific analysis, employing “extrapolation” without overstating the evidence."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "variability",
+        "ar": "التباين المتغير",
+        "prompt": "Explain the implications of “variability” for a complex issue in scientific analysis; anticipate a challenge."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "resilience",
+        "ar": "القدرة على التعافي",
+        "prompt": "Reframe an ambiguous claim in scientific analysis using “resilience” to improve precision."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "threshold",
+        "ar": "العتبة",
+        "prompt": "Deliver a short formal briefing in scientific analysis with “threshold” and a carefully justified conclusion."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "feedback",
+        "ar": "التغذية الراجعة",
+        "prompt": "Contrast a short-term and a long-term perspective in scientific analysis, incorporating “feedback”."
+      },
+      {
+        "topic": "العلوم",
+        "cue": "mechanism",
+        "ar": "الآلية",
+        "prompt": "Respond to a critical question in scientific analysis using “mechanism” and acknowledging uncertainty."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "heritage",
+        "ar": "التراث",
+        "prompt": "Present a nuanced position in cultural interpretation using “heritage”; qualify your conclusion."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "knowledge transfer",
+        "ar": "نقل المعرفة",
+        "prompt": "Address a sceptical audience in cultural interpretation and use “knowledge transfer” to make a precise distinction."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "appropriation",
+        "ar": "التملك أو التبني",
+        "prompt": "Evaluate competing explanations in cultural interpretation, incorporating “appropriation” and a limitation."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "hybridisation",
+        "ar": "التهجين",
+        "prompt": "Offer a policy recommendation in cultural interpretation, using “hybridisation” and weighing a trade-off."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "staging",
+        "ar": "الإخراج المسرحي",
+        "prompt": "Summarise a hypothetical dispute in cultural interpretation, employing “staging” without overstating the evidence."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "critical reception",
+        "ar": "التلقي النقدي",
+        "prompt": "Explain the implications of “critical reception” for a complex issue in cultural interpretation; anticipate a challenge."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "representation",
+        "ar": "التمثيل",
+        "prompt": "Reframe an ambiguous claim in cultural interpretation using “representation” to improve precision."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "collective memory",
+        "ar": "الذاكرة الجماعية",
+        "prompt": "Deliver a short formal briefing in cultural interpretation with “collective memory” and a carefully justified conclusion."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "otherness",
+        "ar": "الغيرية",
+        "prompt": "Contrast a short-term and a long-term perspective in cultural interpretation, incorporating “otherness”."
+      },
+      {
+        "topic": "الثقافة",
+        "cue": "contextualisation",
+        "ar": "وضع الشيء في سياقه",
+        "prompt": "Respond to a critical question in cultural interpretation using “contextualisation” and acknowledging uncertainty."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "mediation",
+        "ar": "الوساطة",
+        "prompt": "Present a nuanced position in international relations using “mediation”; qualify your conclusion."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "consensus",
+        "ar": "التوافق",
+        "prompt": "Address a sceptical audience in international relations and use “consensus” to make a precise distinction."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "sovereignty",
+        "ar": "السيادة",
+        "prompt": "Evaluate competing explanations in international relations, incorporating “sovereignty” and a limitation."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "ratification",
+        "ar": "التصديق",
+        "prompt": "Offer a policy recommendation in international relations, using “ratification” and weighing a trade-off."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "cooperation",
+        "ar": "التعاون",
+        "prompt": "Summarise a hypothetical dispute in international relations, employing “cooperation” without overstating the evidence."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "diplomatic reciprocity",
+        "ar": "المعاملة الدبلوماسية بالمثل",
+        "prompt": "Explain the implications of “diplomatic reciprocity” for a complex issue in international relations; anticipate a challenge."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "de-escalation",
+        "ar": "خفض التصعيد",
+        "prompt": "Reframe an ambiguous claim in international relations using “de-escalation” to improve precision."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "deterrence",
+        "ar": "الردع",
+        "prompt": "Deliver a short formal briefing in international relations with “deterrence” and a carefully justified conclusion."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "multilateralism",
+        "ar": "تعددية الأطراف",
+        "prompt": "Contrast a short-term and a long-term perspective in international relations, incorporating “multilateralism”."
+      },
+      {
+        "topic": "الدبلوماسية",
+        "cue": "rapprochement",
+        "ar": "التقارب",
+        "prompt": "Respond to a critical question in international relations using “rapprochement” and acknowledging uncertainty."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "consent",
+        "ar": "الموافقة",
+        "prompt": "Present a nuanced position in professional ethics using “consent”; qualify your conclusion."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "professional ethics",
+        "ar": "أخلاقيات المهنة",
+        "prompt": "Address a sceptical audience in professional ethics and use “professional ethics” to make a precise distinction."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "case law",
+        "ar": "الاجتهاد القضائي",
+        "prompt": "Evaluate competing explanations in professional ethics, incorporating “case law” and a limitation."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "proportionality",
+        "ar": "التناسب",
+        "prompt": "Offer a policy recommendation in professional ethics, using “proportionality” and weighing a trade-off."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "impartiality",
+        "ar": "الحياد",
+        "prompt": "Summarise a hypothetical dispute in professional ethics, employing “impartiality” without overstating the evidence."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "integrity",
+        "ar": "النزاهة",
+        "prompt": "Explain the implications of “integrity” for a complex issue in professional ethics; anticipate a challenge."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "presumption",
+        "ar": "القرينة",
+        "prompt": "Reframe an ambiguous claim in professional ethics using “presumption” to improve precision."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "equity",
+        "ar": "الإنصاف",
+        "prompt": "Deliver a short formal briefing in professional ethics with “equity” and a carefully justified conclusion."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "traceability",
+        "ar": "قابلية التتبع",
+        "prompt": "Contrast a short-term and a long-term perspective in professional ethics, incorporating “traceability”."
+      },
+      {
+        "topic": "القانون والأخلاق",
+        "cue": "redress",
+        "ar": "جبر الضرر",
+        "prompt": "Respond to a critical question in professional ethics using “redress” and acknowledging uncertainty."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "nevertheless",
+        "ar": "ومع ذلك يبقى أن",
+        "prompt": "Present a nuanced position in a formal briefing using “nevertheless”; qualify your conclusion."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "it must be acknowledged that",
+        "ar": "لا بد من الإقرار بأن",
+        "prompt": "Address a sceptical audience in a formal briefing and use “it must be acknowledged that” to make a precise distinction."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "it is advisable to",
+        "ar": "ينبغي أن",
+        "prompt": "Evaluate competing explanations in a formal briefing, incorporating “it is advisable to” and a limitation."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "all the more so",
+        "ar": "من باب أولى",
+        "prompt": "Offer a policy recommendation in a formal briefing, using “all the more so” and weighing a trade-off."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "moreover",
+        "ar": "إضافة إلى ذلك",
+        "prompt": "Summarise a hypothetical dispute in a formal briefing, employing “moreover” without overstating the evidence."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "where applicable",
+        "ar": "عند الاقتضاء",
+        "prompt": "Explain the implications of “where applicable” for a complex issue in a formal briefing; anticipate a challenge."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "in light of",
+        "ar": "على ضوء",
+        "prompt": "Reframe an ambiguous claim in a formal briefing using “in light of” to improve precision."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "upstream",
+        "ar": "في مرحلة سابقة",
+        "prompt": "Deliver a short formal briefing in a formal briefing with “upstream” and a carefully justified conclusion."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "downstream",
+        "ar": "في مرحلة لاحقة",
+        "prompt": "Contrast a short-term and a long-term perspective in a formal briefing, incorporating “downstream”."
+      },
+      {
+        "topic": "التعبير المتقدم",
+        "cue": "subject to",
+        "ar": "رهناً بـ",
+        "prompt": "Respond to a critical question in a formal briefing using “subject to” and acknowledging uncertainty."
+      }
+    ]
+  },
+  "C2": {
+    "vocab": [
+      {
+        "es": "antiphrasis",
+        "ar": "التعبير بعكس المقصود"
+      },
+      {
+        "es": "euphemism",
+        "ar": "التلطيف اللفظي"
+      },
+      {
+        "es": "litotes",
+        "ar": "التقليل لإفادة معنى أقوى"
+      },
+      {
+        "es": "hyperbole",
+        "ar": "المبالغة"
+      },
+      {
+        "es": "metonymy",
+        "ar": "المجاز المرسل"
+      },
+      {
+        "es": "synecdoche",
+        "ar": "المجاز بعلاقة الجزء والكل"
+      },
+      {
+        "es": "chiasmus",
+        "ar": "التقابل المعكوس"
+      },
+      {
+        "es": "apophasis",
+        "ar": "ذكر الشيء بادعاء السكوت عنه"
+      },
+      {
+        "es": "anaphora",
+        "ar": "التكرار الاستهلالي"
+      },
+      {
+        "es": "oxymoron",
+        "ar": "الجمع بين لفظين متضادين"
+      },
+      {
+        "es": "aporia",
+        "ar": "مأزق منطقي"
+      },
+      {
+        "es": "sophistry",
+        "ar": "المغالطة"
+      },
+      {
+        "es": "syllogism",
+        "ar": "القياس المنطقي"
+      },
+      {
+        "es": "tautology",
+        "ar": "التكرار المنطقي"
+      },
+      {
+        "es": "antinomy",
+        "ar": "التعارض المبدئي"
+      },
+      {
+        "es": "heuristic",
+        "ar": "الاستدلال الاستكشافي"
+      },
+      {
+        "es": "conjecture",
+        "ar": "التخمين النظري"
+      },
+      {
+        "es": "corollary",
+        "ar": "النتيجة الملازمة"
+      },
+      {
+        "es": "contingency",
+        "ar": "عدم الحتمية"
+      },
+      {
+        "es": "axiom",
+        "ar": "المسلّمة"
+      },
+      {
+        "es": "epistemology",
+        "ar": "نظرية المعرفة"
+      },
+      {
+        "es": "ontology",
+        "ar": "علم الوجود"
+      },
+      {
+        "es": "teleology",
+        "ar": "الغائية"
+      },
+      {
+        "es": "determinism",
+        "ar": "الحتمية"
+      },
+      {
+        "es": "immanence",
+        "ar": "المحايثة"
+      },
+      {
+        "es": "transcendence",
+        "ar": "التعالي"
+      },
+      {
+        "es": "dialectics",
+        "ar": "الجدلية"
+      },
+      {
+        "es": "pragmatism",
+        "ar": "البراغماتية"
+      },
+      {
+        "es": "phenomenology",
+        "ar": "علم الظواهر"
+      },
+      {
+        "es": "nihilism",
+        "ar": "العدمية"
+      },
+      {
+        "es": "polysemy",
+        "ar": "تعدد المعاني"
+      },
+      {
+        "es": "implication",
+        "ar": "المعنى الضمني"
+      },
+      {
+        "es": "connotation",
+        "ar": "الإيحاء الدلالي"
+      },
+      {
+        "es": "denotation",
+        "ar": "الدلالة المباشرة"
+      },
+      {
+        "es": "intertextuality",
+        "ar": "التناص"
+      },
+      {
+        "es": "focalisation",
+        "ar": "التبئير السردي"
+      },
+      {
+        "es": "digression",
+        "ar": "الاستطراد"
+      },
+      {
+        "es": "prosody",
+        "ar": "الإيقاع والنبر"
+      },
+      {
+        "es": "elevated register",
+        "ar": "السجل اللغوي الراقي"
+      },
+      {
+        "es": "idiolect",
+        "ar": "الأسلوب اللغوي الفردي"
+      },
+      {
+        "es": "pull out all the stops",
+        "ar": "يبذل كل ما في وسعه"
+      },
+      {
+        "es": "come out on top",
+        "ar": "يخرج من الموقف بنجاح"
+      },
+      {
+        "es": "soften one's stance",
+        "ar": "يخفف من تشدده"
+      },
+      {
+        "es": "take the opposite view",
+        "ar": "يتخذ موقفاً معاكساً"
+      },
+      {
+        "es": "cut short",
+        "ar": "يضع حداً سريعاً لـ"
+      },
+      {
+        "es": "lead someone up the garden path",
+        "ar": "يخدع شخصاً"
+      },
+      {
+        "es": "raise suspicions",
+        "ar": "يثير الشك"
+      },
+      {
+        "es": "hold one's own",
+        "ar": "يقف نداً قوياً"
+      },
+      {
+        "es": "put things in perspective",
+        "ar": "يضع الأمور في منظورها الصحيح"
+      },
+      {
+        "es": "have a say",
+        "ar": "يكون له رأي مسموع"
+      },
+      {
+        "es": "circumspect",
+        "ar": "حذر ومتأن"
+      },
+      {
+        "es": "pedantic",
+        "ar": "مبالغ في التدقيق والتمسك بالقواعد"
+      },
+      {
+        "es": "peremptory",
+        "ar": "جازم لا يقبل الاعتراض"
+      },
+      {
+        "es": "fragmentary",
+        "ar": "ناقص أو مليء بالثغرات"
+      },
+      {
+        "es": "ubiquitous",
+        "ar": "موجود في كل مكان"
+      },
+      {
+        "es": "equivocal",
+        "ar": "ملتبس"
+      },
+      {
+        "es": "fallacious",
+        "ar": "مضلل"
+      },
+      {
+        "es": "surreptitious",
+        "ar": "خفي أو متسلل"
+      },
+      {
+        "es": "pervasive",
+        "ar": "شديد الحضور والتأثير"
+      },
+      {
+        "es": "ineluctable",
+        "ar": "لا مفر منه"
+      },
+      {
+        "es": "anomie",
+        "ar": "تفكك المعايير الاجتماعية"
+      },
+      {
+        "es": "doxa",
+        "ar": "الرأي الشائع السائد"
+      },
+      {
+        "es": "commodification",
+        "ar": "تحويل الشيء إلى سلعة"
+      },
+      {
+        "es": "reification",
+        "ar": "التشييء"
+      },
+      {
+        "es": "standardisation",
+        "ar": "التوحيد المعياري"
+      },
+      {
+        "es": "polarisation",
+        "ar": "الاستقطاب"
+      },
+      {
+        "es": "compartmentalisation",
+        "ar": "العزل بين المجالات"
+      },
+      {
+        "es": "ostracism",
+        "ar": "النبذ الاجتماعي"
+      },
+      {
+        "es": "corporatism",
+        "ar": "النزعة الفئوية المهنية"
+      },
+      {
+        "es": "heritagisation",
+        "ar": "إضفاء صفة التراث"
+      },
+      {
+        "es": "lapse",
+        "ar": "سقوط المفعول"
+      },
+      {
+        "es": "inadmissibility",
+        "ar": "عدم قبول الدعوى"
+      },
+      {
+        "es": "procedural time bar",
+        "ar": "سقوط الحق في الإجراء بانقضاء الأجل"
+      },
+      {
+        "es": "derogation",
+        "ar": "الاستثناء من القاعدة"
+      },
+      {
+        "es": "repeal",
+        "ar": "إلغاء التشريع"
+      },
+      {
+        "es": "usufruct",
+        "ar": "حق الانتفاع"
+      },
+      {
+        "es": "prerogative",
+        "ar": "الصلاحية الخاصة"
+      },
+      {
+        "es": "injunction",
+        "ar": "الأمر الملزم"
+      },
+      {
+        "es": "collusion",
+        "ar": "التواطؤ"
+      },
+      {
+        "es": "misconduct in public office",
+        "ar": "إخلال الموظف بواجباته"
+      },
+      {
+        "es": "heterogeneity",
+        "ar": "عدم التجانس"
+      },
+      {
+        "es": "concomitance",
+        "ar": "التزامن"
+      },
+      {
+        "es": "dichotomy",
+        "ar": "الثنائية التقسيمية"
+      },
+      {
+        "es": "hierarchisation",
+        "ar": "الترتيب الهرمي"
+      },
+      {
+        "es": "recursion",
+        "ar": "الاستدعاء الذاتي"
+      },
+      {
+        "es": "discontinuity",
+        "ar": "الانقطاع"
+      },
+      {
+        "es": "stratification",
+        "ar": "التطبق"
+      },
+      {
+        "es": "aggregation",
+        "ar": "التجميع"
+      },
+      {
+        "es": "granularity",
+        "ar": "درجة التفصيل"
+      },
+      {
+        "es": "nonlinearity",
+        "ar": "اللاخطية"
+      },
+      {
+        "es": "at the very least",
+        "ar": "على أقل تقدير"
+      },
+      {
+        "es": "far from it",
+        "ar": "بل بعيد كل البعد"
+      },
+      {
+        "es": "be that as it may",
+        "ar": "أياً يكن الأمر"
+      },
+      {
+        "es": "provided only that",
+        "ar": "شريطة قدر يسير من"
+      },
+      {
+        "es": "notwithstanding",
+        "ar": "على الرغم من"
+      },
+      {
+        "es": "against the grain",
+        "ar": "عكس اتجاه"
+      },
+      {
+        "es": "unbeknownst to",
+        "ar": "دون علم"
+      },
+      {
+        "es": "by implication",
+        "ar": "بشكل ضمني خفي"
+      },
+      {
+        "es": "what is more",
+        "ar": "علاوة على ذلك"
+      },
+      {
+        "es": "with good reason",
+        "ar": "عن حق"
+      }
+    ],
+    "convo": [
+      {
+        "topic": "البلاغة",
+        "cue": "antiphrasis",
+        "ar": "التعبير بعكس المقصود",
+        "prompt": "In rhetorical analysis, use or explain “antiphrasis” while distinguishing an apparent tension from a genuine contradiction."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "euphemism",
+        "ar": "التلطيف اللفظي",
+        "prompt": "Adapt an argument in rhetorical analysis for two contrasting audiences, incorporating “euphemism” naturally."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "litotes",
+        "ar": "التقليل لإفادة معنى أقوى",
+        "prompt": "Critique a hypothetical claim in rhetorical analysis using “litotes”; expose an implicit assumption."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "hyperbole",
+        "ar": "المبالغة",
+        "prompt": "Construct a nuanced rebuttal in rhetorical analysis with “hyperbole”, allowing for an exception."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "metonymy",
+        "ar": "المجاز المرسل",
+        "prompt": "Illustrate “metonymy” in rhetorical analysis with an original example, then discuss its limitations."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "synecdoche",
+        "ar": "المجاز بعلاقة الجزء والكل",
+        "prompt": "Explain a subtle distinction in rhetorical analysis using “synecdoche” and offer a counterexample."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "chiasmus",
+        "ar": "التقابل المعكوس",
+        "prompt": "Deliver a persuasive response in rhetorical analysis using “chiasmus” while avoiding overgeneralisation."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "apophasis",
+        "ar": "ذكر الشيء بادعاء السكوت عنه",
+        "prompt": "Reconcile two apparently conflicting views in rhetorical analysis using “apophasis” where appropriate."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "anaphora",
+        "ar": "التكرار الاستهلالي",
+        "prompt": "Respond to a challenging question in rhetorical analysis involving “anaphora”, adjusting your register and tone."
+      },
+      {
+        "topic": "البلاغة",
+        "cue": "oxymoron",
+        "ar": "الجمع بين لفظين متضادين",
+        "prompt": "Give a precise, balanced synthesis in rhetorical analysis incorporating “oxymoron” and a qualification."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "aporia",
+        "ar": "مأزق منطقي",
+        "prompt": "In logical reasoning, use or explain “aporia” while distinguishing an apparent tension from a genuine contradiction."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "sophistry",
+        "ar": "المغالطة",
+        "prompt": "Adapt an argument in logical reasoning for two contrasting audiences, incorporating “sophistry” naturally."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "syllogism",
+        "ar": "القياس المنطقي",
+        "prompt": "Critique a hypothetical claim in logical reasoning using “syllogism”; expose an implicit assumption."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "tautology",
+        "ar": "التكرار المنطقي",
+        "prompt": "Construct a nuanced rebuttal in logical reasoning with “tautology”, allowing for an exception."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "antinomy",
+        "ar": "التعارض المبدئي",
+        "prompt": "Illustrate “antinomy” in logical reasoning with an original example, then discuss its limitations."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "heuristic",
+        "ar": "الاستدلال الاستكشافي",
+        "prompt": "Explain a subtle distinction in logical reasoning using “heuristic” and offer a counterexample."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "conjecture",
+        "ar": "التخمين النظري",
+        "prompt": "Deliver a persuasive response in logical reasoning using “conjecture” while avoiding overgeneralisation."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "corollary",
+        "ar": "النتيجة الملازمة",
+        "prompt": "Reconcile two apparently conflicting views in logical reasoning using “corollary” where appropriate."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "contingency",
+        "ar": "عدم الحتمية",
+        "prompt": "Respond to a challenging question in logical reasoning involving “contingency”, adjusting your register and tone."
+      },
+      {
+        "topic": "المنطق",
+        "cue": "axiom",
+        "ar": "المسلّمة",
+        "prompt": "Give a precise, balanced synthesis in logical reasoning incorporating “axiom” and a qualification."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "epistemology",
+        "ar": "نظرية المعرفة",
+        "prompt": "In philosophical debate, use or explain “epistemology” while distinguishing an apparent tension from a genuine contradiction."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "ontology",
+        "ar": "علم الوجود",
+        "prompt": "Adapt an argument in philosophical debate for two contrasting audiences, incorporating “ontology” naturally."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "teleology",
+        "ar": "الغائية",
+        "prompt": "Critique a hypothetical claim in philosophical debate using “teleology”; expose an implicit assumption."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "determinism",
+        "ar": "الحتمية",
+        "prompt": "Construct a nuanced rebuttal in philosophical debate with “determinism”, allowing for an exception."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "immanence",
+        "ar": "المحايثة",
+        "prompt": "Illustrate “immanence” in philosophical debate with an original example, then discuss its limitations."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "transcendence",
+        "ar": "التعالي",
+        "prompt": "Explain a subtle distinction in philosophical debate using “transcendence” and offer a counterexample."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "dialectics",
+        "ar": "الجدلية",
+        "prompt": "Deliver a persuasive response in philosophical debate using “dialectics” while avoiding overgeneralisation."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "pragmatism",
+        "ar": "البراغماتية",
+        "prompt": "Reconcile two apparently conflicting views in philosophical debate using “pragmatism” where appropriate."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "phenomenology",
+        "ar": "علم الظواهر",
+        "prompt": "Respond to a challenging question in philosophical debate involving “phenomenology”, adjusting your register and tone."
+      },
+      {
+        "topic": "الفلسفة",
+        "cue": "nihilism",
+        "ar": "العدمية",
+        "prompt": "Give a precise, balanced synthesis in philosophical debate incorporating “nihilism” and a qualification."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "polysemy",
+        "ar": "تعدد المعاني",
+        "prompt": "In literary and linguistic analysis, use or explain “polysemy” while distinguishing an apparent tension from a genuine contradiction."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "implication",
+        "ar": "المعنى الضمني",
+        "prompt": "Adapt an argument in literary and linguistic analysis for two contrasting audiences, incorporating “implication” naturally."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "connotation",
+        "ar": "الإيحاء الدلالي",
+        "prompt": "Critique a hypothetical claim in literary and linguistic analysis using “connotation”; expose an implicit assumption."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "denotation",
+        "ar": "الدلالة المباشرة",
+        "prompt": "Construct a nuanced rebuttal in literary and linguistic analysis with “denotation”, allowing for an exception."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "intertextuality",
+        "ar": "التناص",
+        "prompt": "Illustrate “intertextuality” in literary and linguistic analysis with an original example, then discuss its limitations."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "focalisation",
+        "ar": "التبئير السردي",
+        "prompt": "Explain a subtle distinction in literary and linguistic analysis using “focalisation” and offer a counterexample."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "digression",
+        "ar": "الاستطراد",
+        "prompt": "Deliver a persuasive response in literary and linguistic analysis using “digression” while avoiding overgeneralisation."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "prosody",
+        "ar": "الإيقاع والنبر",
+        "prompt": "Reconcile two apparently conflicting views in literary and linguistic analysis using “prosody” where appropriate."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "elevated register",
+        "ar": "السجل اللغوي الراقي",
+        "prompt": "Respond to a challenging question in literary and linguistic analysis involving “elevated register”, adjusting your register and tone."
+      },
+      {
+        "topic": "اللغة والأدب",
+        "cue": "idiolect",
+        "ar": "الأسلوب اللغوي الفردي",
+        "prompt": "Give a precise, balanced synthesis in literary and linguistic analysis incorporating “idiolect” and a qualification."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "pull out all the stops",
+        "ar": "يبذل كل ما في وسعه",
+        "prompt": "In idiomatic communication, use or explain “pull out all the stops” while distinguishing an apparent tension from a genuine contradiction."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "come out on top",
+        "ar": "يخرج من الموقف بنجاح",
+        "prompt": "Adapt an argument in idiomatic communication for two contrasting audiences, incorporating “come out on top” naturally."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "soften one's stance",
+        "ar": "يخفف من تشدده",
+        "prompt": "Critique a hypothetical claim in idiomatic communication using “soften one's stance”; expose an implicit assumption."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "take the opposite view",
+        "ar": "يتخذ موقفاً معاكساً",
+        "prompt": "Construct a nuanced rebuttal in idiomatic communication with “take the opposite view”, allowing for an exception."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "cut short",
+        "ar": "يضع حداً سريعاً لـ",
+        "prompt": "Illustrate “cut short” in idiomatic communication with an original example, then discuss its limitations."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "lead someone up the garden path",
+        "ar": "يخدع شخصاً",
+        "prompt": "Explain a subtle distinction in idiomatic communication using “lead someone up the garden path” and offer a counterexample."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "raise suspicions",
+        "ar": "يثير الشك",
+        "prompt": "Deliver a persuasive response in idiomatic communication using “raise suspicions” while avoiding overgeneralisation."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "hold one's own",
+        "ar": "يقف نداً قوياً",
+        "prompt": "Reconcile two apparently conflicting views in idiomatic communication using “hold one's own” where appropriate."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "put things in perspective",
+        "ar": "يضع الأمور في منظورها الصحيح",
+        "prompt": "Respond to a challenging question in idiomatic communication involving “put things in perspective”, adjusting your register and tone."
+      },
+      {
+        "topic": "التعبيرات الاصطلاحية",
+        "cue": "have a say",
+        "ar": "يكون له رأي مسموع",
+        "prompt": "Give a precise, balanced synthesis in idiomatic communication incorporating “have a say” and a qualification."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "circumspect",
+        "ar": "حذر ومتأن",
+        "prompt": "In nuanced evaluation, use or explain “circumspect” while distinguishing an apparent tension from a genuine contradiction."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "pedantic",
+        "ar": "مبالغ في التدقيق والتمسك بالقواعد",
+        "prompt": "Adapt an argument in nuanced evaluation for two contrasting audiences, incorporating “pedantic” naturally."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "peremptory",
+        "ar": "جازم لا يقبل الاعتراض",
+        "prompt": "Critique a hypothetical claim in nuanced evaluation using “peremptory”; expose an implicit assumption."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "fragmentary",
+        "ar": "ناقص أو مليء بالثغرات",
+        "prompt": "Construct a nuanced rebuttal in nuanced evaluation with “fragmentary”, allowing for an exception."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "ubiquitous",
+        "ar": "موجود في كل مكان",
+        "prompt": "Illustrate “ubiquitous” in nuanced evaluation with an original example, then discuss its limitations."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "equivocal",
+        "ar": "ملتبس",
+        "prompt": "Explain a subtle distinction in nuanced evaluation using “equivocal” and offer a counterexample."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "fallacious",
+        "ar": "مضلل",
+        "prompt": "Deliver a persuasive response in nuanced evaluation using “fallacious” while avoiding overgeneralisation."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "surreptitious",
+        "ar": "خفي أو متسلل",
+        "prompt": "Reconcile two apparently conflicting views in nuanced evaluation using “surreptitious” where appropriate."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "pervasive",
+        "ar": "شديد الحضور والتأثير",
+        "prompt": "Respond to a challenging question in nuanced evaluation involving “pervasive”, adjusting your register and tone."
+      },
+      {
+        "topic": "الدقة",
+        "cue": "ineluctable",
+        "ar": "لا مفر منه",
+        "prompt": "Give a precise, balanced synthesis in nuanced evaluation incorporating “ineluctable” and a qualification."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "anomie",
+        "ar": "تفكك المعايير الاجتماعية",
+        "prompt": "In social criticism, use or explain “anomie” while distinguishing an apparent tension from a genuine contradiction."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "doxa",
+        "ar": "الرأي الشائع السائد",
+        "prompt": "Adapt an argument in social criticism for two contrasting audiences, incorporating “doxa” naturally."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "commodification",
+        "ar": "تحويل الشيء إلى سلعة",
+        "prompt": "Critique a hypothetical claim in social criticism using “commodification”; expose an implicit assumption."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "reification",
+        "ar": "التشييء",
+        "prompt": "Construct a nuanced rebuttal in social criticism with “reification”, allowing for an exception."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "standardisation",
+        "ar": "التوحيد المعياري",
+        "prompt": "Illustrate “standardisation” in social criticism with an original example, then discuss its limitations."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "polarisation",
+        "ar": "الاستقطاب",
+        "prompt": "Explain a subtle distinction in social criticism using “polarisation” and offer a counterexample."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "compartmentalisation",
+        "ar": "العزل بين المجالات",
+        "prompt": "Deliver a persuasive response in social criticism using “compartmentalisation” while avoiding overgeneralisation."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "ostracism",
+        "ar": "النبذ الاجتماعي",
+        "prompt": "Reconcile two apparently conflicting views in social criticism using “ostracism” where appropriate."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "corporatism",
+        "ar": "النزعة الفئوية المهنية",
+        "prompt": "Respond to a challenging question in social criticism involving “corporatism”, adjusting your register and tone."
+      },
+      {
+        "topic": "المجتمع والفكر",
+        "cue": "heritagisation",
+        "ar": "إضفاء صفة التراث",
+        "prompt": "Give a precise, balanced synthesis in social criticism incorporating “heritagisation” and a qualification."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "lapse",
+        "ar": "سقوط المفعول",
+        "prompt": "In legal interpretation, use or explain “lapse” while distinguishing an apparent tension from a genuine contradiction."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "inadmissibility",
+        "ar": "عدم قبول الدعوى",
+        "prompt": "Adapt an argument in legal interpretation for two contrasting audiences, incorporating “inadmissibility” naturally."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "procedural time bar",
+        "ar": "سقوط الحق في الإجراء بانقضاء الأجل",
+        "prompt": "Critique a hypothetical claim in legal interpretation using “procedural time bar”; expose an implicit assumption."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "derogation",
+        "ar": "الاستثناء من القاعدة",
+        "prompt": "Construct a nuanced rebuttal in legal interpretation with “derogation”, allowing for an exception."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "repeal",
+        "ar": "إلغاء التشريع",
+        "prompt": "Illustrate “repeal” in legal interpretation with an original example, then discuss its limitations."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "usufruct",
+        "ar": "حق الانتفاع",
+        "prompt": "Explain a subtle distinction in legal interpretation using “usufruct” and offer a counterexample."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "prerogative",
+        "ar": "الصلاحية الخاصة",
+        "prompt": "Deliver a persuasive response in legal interpretation using “prerogative” while avoiding overgeneralisation."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "injunction",
+        "ar": "الأمر الملزم",
+        "prompt": "Reconcile two apparently conflicting views in legal interpretation using “injunction” where appropriate."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "collusion",
+        "ar": "التواطؤ",
+        "prompt": "Respond to a challenging question in legal interpretation involving “collusion”, adjusting your register and tone."
+      },
+      {
+        "topic": "القانون والسياسة",
+        "cue": "misconduct in public office",
+        "ar": "إخلال الموظف بواجباته",
+        "prompt": "Give a precise, balanced synthesis in legal interpretation incorporating “misconduct in public office” and a qualification."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "heterogeneity",
+        "ar": "عدم التجانس",
+        "prompt": "In complex systems, use or explain “heterogeneity” while distinguishing an apparent tension from a genuine contradiction."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "concomitance",
+        "ar": "التزامن",
+        "prompt": "Adapt an argument in complex systems for two contrasting audiences, incorporating “concomitance” naturally."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "dichotomy",
+        "ar": "الثنائية التقسيمية",
+        "prompt": "Critique a hypothetical claim in complex systems using “dichotomy”; expose an implicit assumption."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "hierarchisation",
+        "ar": "الترتيب الهرمي",
+        "prompt": "Construct a nuanced rebuttal in complex systems with “hierarchisation”, allowing for an exception."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "recursion",
+        "ar": "الاستدعاء الذاتي",
+        "prompt": "Illustrate “recursion” in complex systems with an original example, then discuss its limitations."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "discontinuity",
+        "ar": "الانقطاع",
+        "prompt": "Explain a subtle distinction in complex systems using “discontinuity” and offer a counterexample."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "stratification",
+        "ar": "التطبق",
+        "prompt": "Deliver a persuasive response in complex systems using “stratification” while avoiding overgeneralisation."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "aggregation",
+        "ar": "التجميع",
+        "prompt": "Reconcile two apparently conflicting views in complex systems using “aggregation” where appropriate."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "granularity",
+        "ar": "درجة التفصيل",
+        "prompt": "Respond to a challenging question in complex systems involving “granularity”, adjusting your register and tone."
+      },
+      {
+        "topic": "التحليل المعمق",
+        "cue": "nonlinearity",
+        "ar": "اللاخطية",
+        "prompt": "Give a precise, balanced synthesis in complex systems incorporating “nonlinearity” and a qualification."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "at the very least",
+        "ar": "على أقل تقدير",
+        "prompt": "In a high-level discussion, use or explain “at the very least” while distinguishing an apparent tension from a genuine contradiction."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "far from it",
+        "ar": "بل بعيد كل البعد",
+        "prompt": "Adapt an argument in a high-level discussion for two contrasting audiences, incorporating “far from it” naturally."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "be that as it may",
+        "ar": "أياً يكن الأمر",
+        "prompt": "Critique a hypothetical claim in a high-level discussion using “be that as it may”; expose an implicit assumption."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "provided only that",
+        "ar": "شريطة قدر يسير من",
+        "prompt": "Construct a nuanced rebuttal in a high-level discussion with “provided only that”, allowing for an exception."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "notwithstanding",
+        "ar": "على الرغم من",
+        "prompt": "Illustrate “notwithstanding” in a high-level discussion with an original example, then discuss its limitations."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "against the grain",
+        "ar": "عكس اتجاه",
+        "prompt": "Explain a subtle distinction in a high-level discussion using “against the grain” and offer a counterexample."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "unbeknownst to",
+        "ar": "دون علم",
+        "prompt": "Deliver a persuasive response in a high-level discussion using “unbeknownst to” while avoiding overgeneralisation."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "by implication",
+        "ar": "بشكل ضمني خفي",
+        "prompt": "Reconcile two apparently conflicting views in a high-level discussion using “by implication” where appropriate."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "what is more",
+        "ar": "علاوة على ذلك",
+        "prompt": "Respond to a challenging question in a high-level discussion involving “what is more”, adjusting your register and tone."
+      },
+      {
+        "topic": "الأسلوب الراقي",
+        "cue": "with good reason",
+        "ar": "عن حق",
+        "prompt": "Give a precise, balanced synthesis in a high-level discussion incorporating “with good reason” and a qualification."
+      }
+    ]
+  }
+}

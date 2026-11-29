@@ -1,0 +1,938 @@
+[
+  {
+    "id": "a1-1",
+    "level": "A1",
+    "title": "التعارف",
+    "icon": "👋",
+    "es": "Getting to know someone",
+    "goal": "تقديم النفس",
+    "turns": [
+      [
+        "Hello! What's your name?",
+        "مرحباً! ما اسمك؟"
+      ],
+      [
+        "I'm Lina. And you?",
+        "اسمي لينا، وأنت؟"
+      ],
+      [
+        "I'm Paul. Where are you from?",
+        "أنا بول. من أين أنت؟"
+      ],
+      [
+        "I'm from Egypt. Nice to meet you!",
+        "أنا من مصر. تشرفت بمعرفتك!"
+      ]
+    ]
+  },
+  {
+    "id": "a1-2",
+    "level": "A1",
+    "title": "المقهى",
+    "icon": "☕",
+    "es": "At a café",
+    "goal": "طلب مشروب",
+    "turns": [
+      [
+        "What would you like?",
+        "ماذا ترغب؟"
+      ],
+      [
+        "A coffee, please.",
+        "قهوة من فضلك."
+      ],
+      [
+        "With milk?",
+        "مع الحليب؟"
+      ],
+      [
+        "No, thanks.",
+        "لا، شكراً."
+      ]
+    ]
+  },
+  {
+    "id": "a1-3",
+    "level": "A1",
+    "title": "العائلة",
+    "icon": "👪",
+    "es": "Family",
+    "goal": "وصف الأسرة",
+    "turns": [
+      [
+        "Have you got any brothers or sisters?",
+        "هل لديك إخوة وأخوات؟"
+      ],
+      [
+        "Yes, I've got a sister.",
+        "نعم، لدي أخت."
+      ],
+      [
+        "What's her name?",
+        "ما اسمها؟"
+      ],
+      [
+        "Her name is Sara.",
+        "اسمها سارة."
+      ]
+    ]
+  },
+  {
+    "id": "a1-4",
+    "level": "A1",
+    "title": "التسوق",
+    "icon": "🛍️",
+    "es": "Shopping",
+    "goal": "السؤال عن السعر",
+    "turns": [
+      [
+        "How much is this shirt?",
+        "كم سعر هذا القميص؟"
+      ],
+      [
+        "It's twenty pounds.",
+        "سعره عشرون جنيهاً إسترلينياً."
+      ],
+      [
+        "Can I try it on?",
+        "هل يمكنني تجربته؟"
+      ],
+      [
+        "Of course!",
+        "بالتأكيد!"
+      ]
+    ]
+  },
+  {
+    "id": "a1-5",
+    "level": "A1",
+    "title": "الاتجاهات",
+    "icon": "📍",
+    "es": "Asking for directions",
+    "goal": "السؤال عن مكان",
+    "turns": [
+      [
+        "Excuse me, where's the station?",
+        "عذراً، أين المحطة؟"
+      ],
+      [
+        "It's next to the bank.",
+        "إنها بجوار البنك."
+      ],
+      [
+        "Is it far?",
+        "هل هي بعيدة؟"
+      ],
+      [
+        "No, it's a five-minute walk.",
+        "لا، على بعد خمس دقائق سيراً."
+      ]
+    ]
+  },
+  {
+    "id": "a1-6",
+    "level": "A1",
+    "title": "الروتين",
+    "icon": "⏰",
+    "es": "My day",
+    "goal": "وصف اليوم",
+    "turns": [
+      [
+        "What time do you get up?",
+        "في أي ساعة تستيقظ؟"
+      ],
+      [
+        "I get up at seven.",
+        "أستيقظ في السابعة."
+      ],
+      [
+        "And then?",
+        "وبعد ذلك؟"
+      ],
+      [
+        "I have breakfast.",
+        "أتناول إفطاري."
+      ]
+    ]
+  },
+  {
+    "id": "a2-1",
+    "level": "A2",
+    "title": "الفندق",
+    "icon": "🏨",
+    "es": "At the hotel",
+    "goal": "تأكيد الحجز",
+    "turns": [
+      [
+        "Do you have a reservation?",
+        "هل لديك حجز؟"
+      ],
+      [
+        "Yes, under the name Karim Ali.",
+        "نعم، باسم كريم علي."
+      ],
+      [
+        "How many nights are you staying?",
+        "كم ليلة ستقيم؟"
+      ],
+      [
+        "Three nights. Is breakfast included?",
+        "ثلاث ليالٍ. هل الإفطار مشمول؟"
+      ]
+    ]
+  },
+  {
+    "id": "a2-2",
+    "level": "A2",
+    "title": "العيادة",
+    "icon": "🩺",
+    "es": "At the doctor's",
+    "goal": "وصف الأعراض",
+    "turns": [
+      [
+        "What brings you in today?",
+        "ما سبب زيارتك؟"
+      ],
+      [
+        "I've had a sore throat since yesterday.",
+        "يؤلمني حلقي منذ أمس."
+      ],
+      [
+        "Have you had a fever?",
+        "هل لديك حمى؟"
+      ],
+      [
+        "No, but I've been coughing a lot.",
+        "لا، لكنني أسعل كثيراً."
+      ]
+    ]
+  },
+  {
+    "id": "a2-3",
+    "level": "A2",
+    "title": "السفر",
+    "icon": "🚆",
+    "es": "At the station",
+    "goal": "شراء تذكرة",
+    "turns": [
+      [
+        "Would you like a single ticket?",
+        "هل تريد تذكرة ذهاب فقط؟"
+      ],
+      [
+        "No, a return to York, please.",
+        "لا، تذكرة ذهاب وإياب إلى يورك، من فضلك."
+      ],
+      [
+        "When would you like to leave?",
+        "متى تريد المغادرة؟"
+      ],
+      [
+        "Tomorrow morning, if possible.",
+        "غداً صباحاً إن أمكن."
+      ]
+    ]
+  },
+  {
+    "id": "a2-4",
+    "level": "A2",
+    "title": "المطعم",
+    "icon": "🍽️",
+    "es": "At a restaurant",
+    "goal": "طلب وجبة",
+    "turns": [
+      [
+        "Are you ready to order?",
+        "هل اخترت؟"
+      ],
+      [
+        "I'd like the fish with rice.",
+        "أود السمك مع الأرز."
+      ],
+      [
+        "And what would you like to drink?",
+        "وماذا تشرب؟"
+      ],
+      [
+        "A bottle of still water, please.",
+        "زجاجة ماء غير غازي، شكراً."
+      ]
+    ]
+  },
+  {
+    "id": "a2-5",
+    "level": "A2",
+    "title": "العطلة",
+    "icon": "🏖️",
+    "es": "Holidays",
+    "goal": "الحديث عن الماضي",
+    "turns": [
+      [
+        "What did you do during the holidays?",
+        "ماذا فعلت أثناء العطلة؟"
+      ],
+      [
+        "I visited Liverpool with my family.",
+        "زرت ليفربول مع عائلتي."
+      ],
+      [
+        "Did you enjoy the city?",
+        "هل أعجبتكم المدينة؟"
+      ],
+      [
+        "Yes, especially the waterfront.",
+        "نعم، وخصوصاً الواجهة البحرية."
+      ]
+    ]
+  },
+  {
+    "id": "a2-6",
+    "level": "A2",
+    "title": "الدعوة",
+    "icon": "📅",
+    "es": "An invitation",
+    "goal": "ترتيب لقاء",
+    "turns": [
+      [
+        "Are you free on Saturday evening?",
+        "هل أنت متفرغ مساء السبت؟"
+      ],
+      [
+        "Yes, why?",
+        "نعم، لماذا؟"
+      ],
+      [
+        "Shall we go to the cinema together?",
+        "هل نذهب إلى السينما معاً؟"
+      ],
+      [
+        "Sure, let's meet at eight.",
+        "موافق، لنلتقِ في الثامنة."
+      ]
+    ]
+  },
+  {
+    "id": "b1-1",
+    "level": "B1",
+    "title": "التجارب",
+    "icon": "🌍",
+    "es": "Living abroad",
+    "goal": "سرد تجربة",
+    "turns": [
+      [
+        "Have you ever lived abroad?",
+        "هل عشت في الخارج من قبل؟"
+      ],
+      [
+        "Yes, I spent a year in Bristol.",
+        "نعم، قضيت عاماً في بريستول."
+      ],
+      [
+        "What made the biggest impression on you?",
+        "ما أكثر شيء أثر فيك؟"
+      ],
+      [
+        "I learnt to adapt to new customs.",
+        "تعلمت التأقلم مع عادات جديدة."
+      ]
+    ]
+  },
+  {
+    "id": "b1-2",
+    "level": "B1",
+    "title": "العمل",
+    "icon": "💼",
+    "es": "Job interview",
+    "goal": "عرض المهارات",
+    "turns": [
+      [
+        "Why do you want to join our team?",
+        "لماذا تريد الانضمام إلى فريقنا؟"
+      ],
+      [
+        "I'd like to develop my communication skills.",
+        "أود تطوير مهارات التواصل لدي."
+      ],
+      [
+        "Have you worked in this field before?",
+        "هل سبق أن عملت في هذا المجال؟"
+      ],
+      [
+        "Yes, I've taken part in several similar projects.",
+        "نعم، شاركت في عدة مشاريع مشابهة."
+      ]
+    ]
+  },
+  {
+    "id": "b1-3",
+    "level": "B1",
+    "title": "النصيحة",
+    "icon": "💬",
+    "es": "Giving advice",
+    "goal": "تقديم اقتراح",
+    "turns": [
+      [
+        "I'm not making progress in English.",
+        "لا أحرز تقدماً في الإنجليزية."
+      ],
+      [
+        "You should practise a little every day.",
+        "ينبغي أن تتدرب قليلاً كل يوم."
+      ],
+      [
+        "How can I improve my listening skills?",
+        "كيف أحسن فهمي السمعي؟"
+      ],
+      [
+        "Try listening to a podcast suited to your level.",
+        "حاول الاستماع إلى بودكاست يناسب مستواك."
+      ]
+    ]
+  },
+  {
+    "id": "b1-4",
+    "level": "B1",
+    "title": "الشكوى",
+    "icon": "🛠️",
+    "es": "Making a complaint",
+    "goal": "حل مشكلة",
+    "turns": [
+      [
+        "How can I help you?",
+        "كيف يمكنني مساعدتك؟"
+      ],
+      [
+        "The product I bought doesn't work.",
+        "المنتج الذي اشتريته لا يعمل."
+      ],
+      [
+        "Would you prefer a replacement or a refund?",
+        "هل تفضل الاستبدال أم استرداد المال؟"
+      ],
+      [
+        "I'd prefer a refund.",
+        "أفضل استرداد المبلغ."
+      ]
+    ]
+  },
+  {
+    "id": "b1-5",
+    "level": "B1",
+    "title": "الذكريات",
+    "icon": "📖",
+    "es": "A travel memory",
+    "goal": "سرد أحداث",
+    "turns": [
+      [
+        "What happened during your walk?",
+        "ماذا حدث أثناء رحلتكم سيراً؟"
+      ],
+      [
+        "While we were walking, it started to rain.",
+        "بينما كنا نمشي بدأ المطر يهطل."
+      ],
+      [
+        "What did you do?",
+        "كيف تصرفتم؟"
+      ],
+      [
+        "We found some shelter near the path.",
+        "وجدنا مأوى قرب المسار."
+      ]
+    ]
+  },
+  {
+    "id": "b1-6",
+    "level": "B1",
+    "title": "المشروع",
+    "icon": "🎯",
+    "es": "Organising an event",
+    "goal": "التخطيط الجماعي",
+    "turns": [
+      [
+        "When should we get the hall ready?",
+        "متى ينبغي أن نجهز القاعة؟"
+      ],
+      [
+        "It would be best to start on Friday.",
+        "من الأفضل البدء يوم الجمعة."
+      ],
+      [
+        "Who will take care of the invitations?",
+        "من سيتولى الدعوات؟"
+      ],
+      [
+        "I can start sending them tomorrow.",
+        "يمكنني إرسالها ابتداء من الغد."
+      ]
+    ]
+  },
+  {
+    "id": "b2-1",
+    "level": "B2",
+    "title": "التكنولوجيا",
+    "icon": "💻",
+    "es": "Digital life",
+    "goal": "عرض حجج",
+    "turns": [
+      [
+        "Does social media really bring people closer together?",
+        "هل تقرب الشبكات الاجتماعية الناس حقاً؟"
+      ],
+      [
+        "It depends on how we use it.",
+        "يعتمد ذلك على طريقة استخدامها."
+      ],
+      [
+        "Could you expand on that argument?",
+        "هل يمكنك توضيح حجتك؟"
+      ],
+      [
+        "It makes communication easier, but it can also increase isolation.",
+        "تسهل التواصل لكنها قد تعزز العزلة أيضاً."
+      ]
+    ]
+  },
+  {
+    "id": "b2-2",
+    "level": "B2",
+    "title": "البيئة",
+    "icon": "🌱",
+    "es": "Climate action",
+    "goal": "اقتراح حلول",
+    "turns": [
+      [
+        "How would you reduce emissions in your city?",
+        "كيف ستخفض الانبعاثات في مدينتك؟"
+      ],
+      [
+        "I'd improve public transport.",
+        "سأطور وسائل النقل العام."
+      ],
+      [
+        "Would that be enough?",
+        "هل يكفي هذا الإجراء؟"
+      ],
+      [
+        "We should encourage cycling as well.",
+        "ينبغي أيضاً تشجيع التنقل بالدراجة."
+      ]
+    ]
+  },
+  {
+    "id": "b2-3",
+    "level": "B2",
+    "title": "التفاوض",
+    "icon": "🤝",
+    "es": "Negotiating a contract",
+    "goal": "التوصل إلى اتفاق",
+    "turns": [
+      [
+        "Your proposal exceeds our budget.",
+        "مقترحكم يتجاوز ميزانيتنا."
+      ],
+      [
+        "We could review some of the services.",
+        "يمكننا مراجعة بعض الخدمات."
+      ],
+      [
+        "Under what conditions would you accept a lower price?",
+        "بأي شروط تقبلون تخفيضاً؟"
+      ],
+      [
+        "Provided that the deadline is extended.",
+        "بشرط تمديد المهلة."
+      ]
+    ]
+  },
+  {
+    "id": "b2-4",
+    "level": "B2",
+    "title": "التعليم",
+    "icon": "🎓",
+    "es": "Education reform",
+    "goal": "مناقشة بدائل",
+    "turns": [
+      [
+        "What would you change about the education system?",
+        "ماذا ستغير في نظام التعليم؟"
+      ],
+      [
+        "I'd make more room for critical thinking.",
+        "سأعطي مساحة أكبر للتفكير النقدي."
+      ],
+      [
+        "How could we develop it in practice?",
+        "كيف نطوره عملياً؟"
+      ],
+      [
+        "By introducing debates and group projects.",
+        "من خلال تقديم نقاشات ومشاريع جماعية."
+      ]
+    ]
+  },
+  {
+    "id": "b2-5",
+    "level": "B2",
+    "title": "العمل عن بعد",
+    "icon": "⚖️",
+    "es": "Remote work",
+    "goal": "الاختلاف بأدب",
+    "turns": [
+      [
+        "Working remotely is always more efficient.",
+        "العمل عن بعد أكثر فعالية دائماً."
+      ],
+      [
+        "I don't entirely share that view.",
+        "لا أشارك هذا الرأي تماماً."
+      ],
+      [
+        "What makes you hesitate?",
+        "ما الذي يجعلك متردداً؟"
+      ],
+      [
+        "We need to consider each team's duties and needs.",
+        "يجب مراعاة مهام واحتياجات كل فريق."
+      ]
+    ]
+  },
+  {
+    "id": "b2-6",
+    "level": "B2",
+    "title": "الإعلام",
+    "icon": "📰",
+    "es": "Checking information",
+    "goal": "تقييم المصادر",
+    "turns": [
+      [
+        "Why are you sceptical about this story?",
+        "لماذا تشك في هذا الخبر؟"
+      ],
+      [
+        "It doesn't identify any sources.",
+        "لا يذكر أي مصدر يمكن تحديده."
+      ],
+      [
+        "How can we verify its reliability?",
+        "كيف نتحقق من موثوقيته؟"
+      ],
+      [
+        "By comparing several independent sources.",
+        "بمقارنة عدة مصادر مستقلة."
+      ]
+    ]
+  },
+  {
+    "id": "c1-1",
+    "level": "C1",
+    "title": "الاقتصاد",
+    "icon": "📊",
+    "es": "A sustainable model",
+    "goal": "تحليل التداعيات",
+    "turns": [
+      [
+        "To what extent is this model viable in the long term?",
+        "إلى أي مدى يمكن استمرار هذا النموذج على المدى الطويل؟"
+      ],
+      [
+        "We should examine its distributional effects.",
+        "ينبغي دراسة آثاره على التوزيع."
+      ],
+      [
+        "Which aspects deserve particular attention?",
+        "أي الجوانب تستحق اهتماماً خاصاً؟"
+      ],
+      [
+        "The concentration of wealth and access to essential services.",
+        "تركز الثروة وإمكانية الوصول إلى الخدمات الأساسية."
+      ]
+    ]
+  },
+  {
+    "id": "c1-2",
+    "level": "C1",
+    "title": "البحث",
+    "icon": "🔬",
+    "es": "Presenting a study",
+    "goal": "التحفظ العلمي",
+    "turns": [
+      [
+        "What conclusions can we draw from these data?",
+        "ما الاستنتاجات الممكنة من هذه البيانات؟"
+      ],
+      [
+        "They reveal an association without establishing causation.",
+        "تبرز ارتباطاً دون إثبات السببية."
+      ],
+      [
+        "How would you strengthen the analysis?",
+        "كيف ستعزز هذا التحليل؟"
+      ],
+      [
+        "I'd control for confounding factors and increase the sample size.",
+        "سأضبط العوامل المربكة وأوسع العينة."
+      ]
+    ]
+  },
+  {
+    "id": "c1-3",
+    "level": "C1",
+    "title": "إدارة الخلافات",
+    "icon": "🤝",
+    "es": "Building consensus",
+    "goal": "الوساطة",
+    "turns": [
+      [
+        "The proposal has raised reservations within the committee.",
+        "يثير المقترح تحفظات داخل اللجنة."
+      ],
+      [
+        "It would be wise to clarify where we differ.",
+        "سيكون من الحكمة توضيح نقاط الاختلاف."
+      ],
+      [
+        "How can we restore a constructive dialogue?",
+        "كيف نعيد حواراً بناءً؟"
+      ],
+      [
+        "By ensuring that each party can set out its priorities.",
+        "بضمان أن يعرض كل طرف أولوياته."
+      ]
+    ]
+  },
+  {
+    "id": "c1-4",
+    "level": "C1",
+    "title": "الثقافة",
+    "icon": "🎭",
+    "es": "Language and identity",
+    "goal": "شرح مفهوم",
+    "turns": [
+      [
+        "How does language shape our identity?",
+        "كيف تشكل اللغة هويتنا؟"
+      ],
+      [
+        "It helps shape our relationship with the world.",
+        "تسهم في تشكيل علاقتنا بالعالم."
+      ],
+      [
+        "Is that influence one-way?",
+        "هل هذا التأثير أحادي الاتجاه؟"
+      ],
+      [
+        "No, identity is also constructed through complex social interactions.",
+        "لا، فالهوية تبنى أيضاً عبر تفاعلات اجتماعية معقدة."
+      ]
+    ]
+  },
+  {
+    "id": "c1-5",
+    "level": "C1",
+    "title": "الأخلاق",
+    "icon": "⚖️",
+    "es": "An ethical dilemma",
+    "goal": "الموازنة بين المبادئ",
+    "turns": [
+      [
+        "Can efficiency take precedence over equity?",
+        "هل يمكن تفضيل الكفاءة على حساب الإنصاف؟"
+      ],
+      [
+        "It depends on the consequences for those affected.",
+        "يتوقف الأمر على العواقب بالنسبة للمعنيين."
+      ],
+      [
+        "What principle would guide your decision?",
+        "أي مبدأ سيوجه قرارك؟"
+      ],
+      [
+        "I'd seek a proportionate and transparent solution.",
+        "سأبحث عن حل متناسب وشفاف."
+      ]
+    ]
+  },
+  {
+    "id": "c1-6",
+    "level": "C1",
+    "title": "العرض المهني",
+    "icon": "🎤",
+    "es": "Presenting a strategy",
+    "goal": "صياغة توصيات",
+    "turns": [
+      [
+        "How can we ensure the system's long-term viability?",
+        "كيف نضمن استمرارية النظام؟"
+      ],
+      [
+        "We need to establish appropriate monitoring indicators.",
+        "ينبغي تحديد مؤشرات متابعة ملائمة."
+      ],
+      [
+        "What if resources become scarce?",
+        "وماذا لو نقصت الموارد؟"
+      ],
+      [
+        "We should prioritise objectives without compromising quality.",
+        "ينبغي ترتيب الأهداف حسب الأولوية دون المساس بالجودة."
+      ]
+    ]
+  },
+  {
+    "id": "c2-1",
+    "level": "C2",
+    "title": "البلاغة",
+    "icon": "🏛️",
+    "es": "An apparent contradiction",
+    "goal": "تفكيك حجة",
+    "turns": [
+      [
+        "Isn't that position inherently contradictory?",
+        "أليس هذا الموقف متناقضاً في جوهره؟"
+      ],
+      [
+        "Only superficially, if we disregard the context.",
+        "إنها كذلك ظاهرياً فقط إذا أهملنا السياق."
+      ],
+      [
+        "How can we resolve the ambiguity?",
+        "كيف نزيل هذا الالتباس؟"
+      ],
+      [
+        "By distinguishing the principle from its practical application.",
+        "بالتمييز بين المبدأ وطرق تطبيقه."
+      ]
+    ]
+  },
+  {
+    "id": "c2-2",
+    "level": "C2",
+    "title": "التعبيرات الاصطلاحية",
+    "icon": "🗣️",
+    "es": "Reading between the lines",
+    "goal": "فهم المجاز",
+    "turns": [
+      [
+        "So, how did the negotiations go?",
+        "إذن كيف جرى التفاوض؟"
+      ],
+      [
+        "At first, each side dug its heels in.",
+        "في البداية تمسك كل طرف بموقفه."
+      ],
+      [
+        "Did you ultimately reach an agreement?",
+        "هل توصلتم في النهاية إلى اتفاق؟"
+      ],
+      [
+        "Yes, both sides softened their stance a little.",
+        "نعم، خفف كل طرف من تشدده قليلاً."
+      ]
+    ]
+  },
+  {
+    "id": "c2-3",
+    "level": "C2",
+    "title": "الأدب",
+    "icon": "📚",
+    "es": "Critical reading",
+    "goal": "تفسير النص",
+    "turns": [
+      [
+        "What's your interpretation of the novel?",
+        "ما قراءتك لهذه الرواية؟"
+      ],
+      [
+        "An implicit critique of social conventions runs through it.",
+        "يلوح فيها نقد للأعراف الاجتماعية بصورة ضمنية."
+      ],
+      [
+        "What evidence supports that reading?",
+        "على أي قرائن تستند في تفسيرك؟"
+      ],
+      [
+        "The disparity between the narrative voice and the characters' actions.",
+        "على التباين بين الصوت السردي وأفعال الشخصيات."
+      ]
+    ]
+  },
+  {
+    "id": "c2-4",
+    "level": "C2",
+    "title": "الدبلوماسية",
+    "icon": "🌐",
+    "es": "A multilateral agreement",
+    "goal": "تفاوض دقيق",
+    "turns": [
+      [
+        "Does a multilateral agreement seem feasible?",
+        "هل يبدو اتفاق متعدد الأطراف ممكناً؟"
+      ],
+      [
+        "Provided the guarantees are reciprocal.",
+        "شريطة أن تكون الضمانات متبادلة."
+      ],
+      [
+        "What if the disagreements persist?",
+        "وماذا لو استمرت الخلافات؟"
+      ],
+      [
+        "We ought to explore more flexible mechanisms for mediation.",
+        "ينبغي استكشاف آليات وساطة أكثر مرونة."
+      ]
+    ]
+  },
+  {
+    "id": "c2-5",
+    "level": "C2",
+    "title": "السخرية",
+    "icon": "💡",
+    "es": "Detecting irony",
+    "goal": "فهم التلميح",
+    "turns": [
+      [
+        "He described the meeting as a resounding success.",
+        "وصف الاجتماع بأنه نجاح باهر."
+      ],
+      [
+        "Judging by his tone, he meant quite the opposite.",
+        "بالنظر إلى النبرة كان يقصد العكس."
+      ],
+      [
+        "What was he trying to imply?",
+        "ماذا كان يحاول التلميح إليه؟"
+      ],
+      [
+        "That the results had fallen well short of expectations.",
+        "أن النتائج كانت بعيدة عن مستوى التوقعات."
+      ]
+    ]
+  },
+  {
+    "id": "c2-6",
+    "level": "C2",
+    "title": "التحليل",
+    "icon": "🧩",
+    "es": "Qualifying a judgement",
+    "goal": "نقد تعميم",
+    "turns": [
+      [
+        "Can we equate the two phenomena without reservation?",
+        "هل يمكن مساواة الظاهرتين دون تحفظ؟"
+      ],
+      [
+        "That would gloss over their inherent heterogeneity.",
+        "سيكون ذلك تجاهلاً لعدم تجانسهما الجوهري."
+      ],
+      [
+        "What distinction, then, is indispensable?",
+        "ما التمييز الضروري إذن؟"
+      ],
+      [
+        "We must disentangle superficial similarities from the underlying mechanisms.",
+        "يجب فصل أوجه التشابه الشكلية عن الآليات الكامنة."
+      ]
+    ]
+  }
+]
